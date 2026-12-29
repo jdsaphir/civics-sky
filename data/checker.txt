@@ -1,0 +1,737 @@
+# UNOFFICIAL help for the answer checker. Nothing here is a USCIS answer, and the app never shows it as one.
+# The official wording is accepted automatically; these lines add other ways to say the same thing.
+#
+#   q001                 question id. Options: loose (descriptive answer, a few extra words are fine), ctx=harmless,words
+#   0: a b|c d?          another way to give official answer 0. See src/core/pattern.ts for the pattern language.
+#   @key label = 0,1     replaces "one item per official answer" (for answers made of several parts)
+#   key: pattern         a way to give that part
+#   ! pattern            a plausible wrong answer
+#   -0                   do not derive a pattern from official answer 0
+
+q001
+0: constitutional republic ; federal republic ; democratic republic ; republic form? government?
+1: constitution|constitutional based? federal republic
+2: representative|representational democracy|democratic government?
+! monarchy ; dictatorship ; communism|communist ; socialism|socialist ; direct democracy ; parliamentary ; oligarchy ; kingdom ; republican party? ; confederation ; capitalism
+
+q002 ctx=supreme,law,land,document
+! bill rights ; declaration independence ; supreme court ; congress ; president ; federal law ; articles confederation
+
+q003 loose
+0: form|create|establish|set_up|make|start|organize new? federal? government ; how government works|organized
+1: define|list|describe|give power|powers|authority government|branches|president|congress ; limit government power
+2: define|describe|create|establish|set_up parts|part|branches|branch government? ; divide|separate government|powers branches|parts|three?
+3: protect|guarantee|give|defend|secure rights|right|freedom|liberty|freedoms people?|citizens?|americans?|everyone? ; protect people rights|freedom
+! independence britain|england ; free from? britain|england|british ; declare war|independence ; freed slaves ; take_away rights|right|freedom
+
+q004 loose
+0: self government ; self governing|governed|rule ; government people|ourselves
+1: popular|people sovereignty
+2: consent governed|people ; governed consent
+3: people govern|rule|run|lead|control themselves|ourselves|government|country ; people have? power ; power belongs|comes|lies people|citizens ; government gets|get power people
+4: social contract
+! president|king|congress|government has? power ; government rules|controls people
+
+q005
+0: amend|amending|amended constitution? ; amendment ; add|pass|adding|passing|make|making|ratify|ratifying amendments|amendment
+1: amendment process
+! president signs|decides ; supreme court decides? ; executive order ; bill rights ; vote|voting ; new laws
+
+q006 loose
+! fought|fight|worked|work civil? rights
+0: basic? rights|freedoms|liberties|freedom|right americans|citizens|people|individuals|everyone ; individual|civil|basic|personal|our|peoples rights|freedoms|liberties
+1: rights people|everyone|everybody|anyone live|living|here us?
+! government|president|congress|states power|powers ; government ; states ; property ; president ; the_constitution
+
+q007 ctx=amendments,amendment,constitution,changes
+
+q008 loose
+0: says? america|us|colonies|country|we|americans|nation free|independent|separate|freed|independence from? britain|british|england|english british?|control? ; declared|declares|declare|announced|gave? independence|freedom from? britain|british|england ; free|freedom|independent|independence british|britain|england control|rule?
+1: everyone|men|persons|everybody|we|all created? equal ; created equal ; equality people
+2: identify|list|names|says|states|gives|recognizes inherent|unalienable|inalienable|natural|god_given rights ; inherent|unalienable|inalienable|natural rights
+3: identify|list|names|says|states|gives|recognizes individual|personal freedoms|freedom|liberties|rights ; individual freedoms|freedom|liberties ; life liberty pursuit? happiness
+! freed slaves ; ended slavery ; created|creates government|constitution ; france ; spain ; women vote ; created congress|president
+
+q009 ctx=document,founding
+0: declaration ; declaration of? freedom_and_independence
+
+q010 ctx=idea,ideas,important
+0: equal rights? ; equality people?|everyone? ; people|men|everyone created? equal
+1: freedom
+2: social contract
+3: natural|inherent|unalienable|inalienable|god_given rights ; rights
+4: limited|limit|limiting government|power government?
+5: self government|governing|rule ; popular sovereignty ; people govern themselves
+! slavery ; monarchy ; communism ; taxes ; king ; money ; unlimited government ; power ; property ; war ; dictatorship
+
+q011 ctx=document,founding
+0: declaration
+
+q012 ctx=economy,economic,system
+0: capitalist economy? ; market economy|system ; market
+1: free market economy?|system? ; free enterprise system?
+! communism|communist ; socialism|socialist ; democracy ; mixed ; feudalism ; black market ; stock market ; planned|command economy ; republic ; money ; dollar
+
+q013 loose
+0: everyone|everybody|people|we|citizens|persons follow|obey|respect|abide|comply law|laws|rules ; everyone|everybody|people equal|same under|before law ; law|laws applies|apply|same everyone|everybody|people ; everyone|everybody subject law|laws
+1: leaders|president|politicians|officials|leader follow|obey|respect|abide|comply law|laws|rules
+2: government follow|obey|respect|abide|comply law|laws|rules
+3: noone|nobody above|over|outside law|laws ; not anyone|person above law|laws ; not above law|laws
+! president makes|make law|laws|rules ; police make|makes law|laws|rules ; follow|obey president|leaders|government|police|king|church ; leaders|president|government|rich above law|laws ; break law|laws ; only citizens|poor|people|immigrants follow|obey law
+
+q014 ctx=document,documents
+0: declaration
+1: articles confederation
+2: federalist|federal papers
+3: anti federalist|federal papers? ; antifederalist papers?
+4: virginia declaration rights?|right?
+5: fundamental orders connecticut?
+6: mayflower compact? ; mayflower contract
+7: iroquois great? law? peace? ; iroquois confederacy|constitution|law ; great law peace
+! bill rights ; emancipation proclamation ; gettysburg address ; star spangled banner ; constitution ; bible ; louisiana purchase
+
+q015 loose
+0: not|no|none one? part|parts|branch|branches|person|side|group|president|government too|all|more|over much? powerful|power|strong|control ; not|noone|nobody one? too|all|much|more|over powerful|power|strong|control ; prevent|stop|avoid|keep one?|any? part|branch|person|group|president|government becoming|getting|having|being|become? too|all|much|more powerful|power|strong ; balance|divide|share|split power|powers ; limit power|powers branch|government
+1: check|checks balance|balances ; check|control each other
+2: separation|separate|separating|separated|division powers|power
+! so? one? president|branch|part|person has|have|gets|get|become|becomes all|more|too powerful|power|control ; make|makes laws ; vote|voting ; because constitution ; tradition ; faster|quicker
+
+q016 ctx=branch,branches,three,3,one,is,government
+-0 ; -1
+@leg Legislative (Congress) = 0,1
+@exe Executive (president) = 0,1
+@jud Judicial (the courts) = 0,1
+leg: legislative|legislature|legislation ; congress
+exe: executive ; president
+jud: judicial|judiciary|judicature ; courts|court ; supreme court
+! military ; police ; senate ; house representatives? ; state ; federal ; cabinet ; vice president ; local ; press|media ; army ; treasury ; governor ; democrats|republicans
+
+q017 ctx=branch,government
+0: executive
+! legislative ; judicial|judiciary ; congress ; military ; supreme court ; senate ; federal ; white house
+
+q018 ctx=branch,part,federal,government,writes,write,law,laws,makes,make
+0: congress
+1: legislature|legislators
+2: legislative ; senate house representatives?
+! executive ; judicial|judiciary ; president ; supreme court ; court|courts ; cabinet ; governor ; police ; state legislature|legislatures ; senate ; house representatives?
+
+q019 ctx=two,2,parts,chamber,chambers,congress,upper,lower,part
+-0
+@sen Senate = 0
+@hou House (of Representatives) = 0
+sen: senate
+hou: house representatives? ; representatives house?
+! president ; supreme court ; judicial|judiciary ; executive ; legislative ; white house ; cabinet ; democrats|democratic party? ; republicans|republican party? ; courts|court ; vice president ; governor ; house commons|lords ; senator|senators
+
+q020 ctx=power,powers,congress,federal
+0: write|make|pass|create|writing|making|passing|creating|approve|enact|enacting law|laws|legislation|bills|bill ; legislate
+1: declare|declaring|declaration war
+2: make|create|approve|pass|set|making|creating|approving|setting|control|write|decide|manage federal|national|governments|us? budget ; budget ; power purse
+! veto|vetoes|vetoing bills?|laws? ; sign|signs|signing bills?|laws? ; enforce|enforces|enforcing law|laws ; appoint|appoints judges|judge ; interpret|explain|review|reviews|explains laws|law ; elect|elects president ; command|commander army|military|chief ; pardon|pardons ; break laws|law ; end|stop|start war
+
+q021 ctx=senators,senator,total,members,people
+
+q022 ctx=years,year,yrs,term,terms,long,every
+
+q023 ctx=senator,senators
+
+q024 ctx=members,member,voting,representatives,representative,house,people
+
+q025 ctx=years,year,yrs,term,terms,long,every
+
+q026 loose
+0: more? closely|close|near|closer follow|to|represent|reflect|match|keep_up public|peoples opinion|will|wishes|views ; follow|reflect|represent|respond|listen|hear|stay_close|stay_connected|keep_up|accountable|responsive public|people|peoples|voters|citizens|constituents opinion?|opinions?|will?|wishes?|views? ; close|closer|closely public|people|voters|citizens opinion? ; public opinion
+! save money ; more|less power ; president decides|wants ; younger|older ; because constitution ; ignore|avoid|against|resist|away public|people opinion? ; less|far closely?|from? follow? public|people opinion?
+
+q027 ctx=senators,senator,each,state,per,every
+
+q028 loose
+0: equal|equally|same|fair represent|representation|represented|power|voice|vote|say ; so? small|smaller states|state equal|same|voice|represented|representation|power ; states|state equal|equally|same ; equality states|small
+1: great compromise ; connecticut compromise
+! population|size ; more people ; large|big|bigger states more|power ; because president ; one democrat|republican ; two parties|houses ; house senate ; three? fifths compromise ; missouri compromise ; not|un equal ; larger|big states|state representation|representatives
+
+q029 ctx=representative,representatives,congressman,congresswoman,house,district
+
+q030 ctx=speaker,house,representatives
+
+q031 loose
+0: citizens|citizen|residents|voters|constituents state|states ; citizens everyone? from? state
+1: people|everyone|everybody|persons|person|all state|states ; whole|entire state
+! district ; country|nation|president|congress|government|party ; governor ; house ; city|county ; people everyone? us|country|america ; legislature ; other|another|different state
+
+q032 loose
+! states|state have? more|less|fewer people
+0: citizens|citizen|residents|voters|constituents|people|everyone|everybody|persons state|states ; voters state ; state voters|citizens|people|residents
+! legislature|legislatures ; governor ; president ; congress ; house ; electoral college ; district ; state senators? ; supreme court ; people everyone? country|nation ; mayor ; other|another|different state
+
+q033 loose
+0: citizens|citizen|residents|voters|constituents congressional? district|districts
+2: people|everyone|everybody|persons|person|all congressional? district|districts ; whole|entire district
+! state|states ; country|nation|president|congress|government|party ; city|county ; senate ; everyone us|country ; governor ; other|another|different district
+
+q034 loose
+0: citizens|citizen|residents|voters|constituents|people|everyone|everybody|persons congressional? district|districts ; district voters|citizens|people|residents
+! state|states ; legislature ; governor ; president ; congress ; senate ; electoral college ; supreme court ; other|another|different district
+
+q035 loose
+0: population ; states? population size?|bigger?|larger?|more?|higher? ; based|depends|according population|people
+1: more|many|most|larger|bigger|greater|higher people|population|citizens|residents ; number|amount people|citizens|residents ; how many people live
+2: some states|state more|bigger|larger|higher people|population|citizens|residents
+! land|area|territory ; less|fewer|smaller|lower people|population ; money|rich|richer ; older ; more senators|power|cities|counties|land ; president decides ; bigger|larger size|land|area ; same|equal population|people
+
+q036 ctx=years,year,yrs,term,terms,elected,every
+
+q037 loose
+0: #22nd amendment? ; #22 amendment ; amendment #22
+1: keep|prevent|stop|avoid president|person|one|anyone|they|him not? becoming|getting|having|being|become|get|have|be|gain? too|all|much|more powerful|power|control ; not president|person|one|anyone? too|all|much|more powerful|power ; limit|limits president|presidents|presidential power|powers ; prevent dictator|dictatorship|king|tyranny ; not dictator|king|dictatorship
+! tradition ; too old|tired ; congress|supreme|court decides|says ; so? president more|too|all powerful|power ; give president more? power ; vote|election ; fair
+
+q038 ctx=president
+
+q039 ctx=president,vice
+
+q040 ctx=president,becomes,become
+0: vice president ; vice pres ; vp ; veep
+! speaker house? ; secretary state? ; senate ; president ; chief justice ; first lady ; president pro_tempore ; next election ; governor ; congress
+
+q041 ctx=power,powers,president
+0: sign|signs|signing|approve|approves bill|bills|law|laws|legislation law?|laws?
+1: veto|vetoes|vetoing|reject|rejects bill?|bills?|laws?|law?|legislation?
+2: enforce|enforces|enforcing|execute|executes|carry_out|carries_out law|laws
+3: commander chief|army|military|forces ; command|commands|lead|leads|leading|commanding|control|controls military|army|troops|armed|forces forces? ; commander military|army
+4: chief? diplomat ; diplomacy ; meet|meets|meeting foreign|world leaders ; represent|represents us|country abroad|foreign|other|diplomatically
+5: appoint|appoints|appointing|nominate|nominates|nominating|name|choose|chooses|pick|picks|select|selects federal?|supreme?|court? judge|judges|justice|justices
+! write|writes|writing|make|makes|making|pass|passes|create|creates law|laws|bills|legislation ; declare|declares|declaring war ; interpret|interprets|explain|explains|review|reviews law|laws ; make|makes|print|prints|mint|coin|coins budget|money ; elect|elects senators|judges|representatives|congress ; amend|amends|change|changes constitution ; ignore|ignores|break|breaks laws|law ; collect|collects|raise taxes ; appoint|appoints senators|representatives|governors ; tax|taxes
+
+q042 ctx=commander,chief,military
+0: president
+! vice president ; secretary defense|war|state|army ; general|generals ; congress ; chief justice ; admiral ; joint chiefs? staff? ; speaker house? ; chairman ; pentagon ; governor
+
+q043 ctx=signs,sign,bill,bills,law,laws
+0: president
+! vice president ; congress ; senate ; supreme court ; speaker house? ; secretary state? ; governor ; senators|senator ; house representatives? ; chief justice
+
+q044 ctx=vetoes,veto,bill,bills
+0: president
+! vice president ; congress ; senate ; supreme court ; speaker house? ; governor ; senators|senator ; house representatives? ; chief justice
+
+q045 ctx=appoints,appoint,judges,judge,federal
+0: president
+! vice president ; congress ; senate ; supreme court ; speaker house? ; governor ; voters|people|citizens ; chief justice ; attorney general
+
+q046 ctx=executive,branch,part
+0: president
+1: cabinet president? ; presidents cabinet
+2: federal|government|executive departments|department|agencies|agency departments?|agencies? ; departments|agencies ; departments agencies
+! congress ; senate ; house representatives? ; supreme court ; courts|court ; legislative ; judicial|judiciary ; judges|judge ; governor ; state agencies|departments|government
+
+q047 loose
+0: advise|advises|advice|advising|advisor|advisors|adviser|advisers|counsel|counsels|guide|guides president? ; help|helps|assist|assists|support|supports president make? decisions?|advice? ; give|gives president? advice|recommendations|guidance ; recommend|recommends president
+! make|makes|write|writes|pass laws|law ; protect|protects|guard president ; elect|elects president? ; advise|advises|help|helps congress|governor|senate|court|judges ; enforce laws ; declare war ; sign|signs|veto bills ; replace|control|controls president ; vote
+
+q048 ctx=position,positions,level,cabinet,department,departments,dept
+0: attorney general
+1: &secretary secretary? agriculture
+2: &secretary secretary? commerce
+3: &secretary secretary? education
+4: &secretary secretary? energy
+5: &secretary secretary? health human? services? ; hhs secretary
+6: &secretary secretary? homeland security
+7: &secretary secretary? housing urban? development? ; hud secretary
+8: &secretary secretary? interior
+9: &secretary secretary? labor|labour
+10: secretary state ; state secretary
+11: &secretary secretary? transportation|transport
+12: &secretary secretary? treasury
+13: &secretary secretary? veterans affairs?
+14: secretary defense|war ; &secretary defense secretary? ; war secretary
+15: vice president ; vp
+16: administrator|head|director environmental protection agency? ; environmental protection agency? administrator|head? ; epa administrator|head
+17: administrator|head|director small business administration? ; small business administration? administrator|head? ; sba administrator|head
+18: director|head central intelligence agency? ; cia director|head ; central intelligence agency director?
+19: director|head management budget ; office management budget director?
+20: director|head national intelligence ; national intelligence director?
+21: us? trade representative
+! president ; speaker house? ; chief justice ; senator|senators ; governor ; judge|judges ; mayor ; secretary money|sports|congress|senate|house|religion|navy|army|finance|police|peace|space ; surgeon general ; postmaster general ; general ; first lady ; press secretary ; majority leader ; congressman ; fbi director? ; director fbi ; state
+
+q049 loose
+0: decide|decides|choose|chooses|elect|elects|select|selects|pick|picks|determine|determines|vote|votes who? president|winner ; elected|becomes president
+1: compromise popular? vote|election president? congress|congressional? selection? ; compromise congress|people|popular congress?|people?
+! educate|teach|school|university|students|college_degree ; elect|elects|choose|chooses|decide|decides senators|judges|congress|governor|governors|representatives|vice ; makes|make|passes laws|law ; counts|count popular? votes ; not decide|elect|choose
+
+q050 ctx=part,judicial,branch
+0: supreme court|courts ; highest court
+1: federal courts|court|judges ; lower federal? courts ; district|appeals|appellate|circuit courts|court ; courts appeals|appeal
+! congress ; senate ; president ; cabinet ; house representatives? ; executive ; legislative ; state|traffic|county|municipal|city courts|court ; police ; lawyers|lawyer ; jail|prison ; attorney general
+
+q051 loose
+0: review|reviews|reviewing|examine|examines|look_at|check|checks|evaluate|evaluates|study|studies law|laws|legislation
+1: explain|explains|explaining|interpret|interprets|interpreting|interpretation|clarify|clarifies law|laws|legislation|constitution
+2: resolve|resolves|settle|settles|decide|decides|solve|solves|judge|judges|handle|handles dispute|disputes|disagreements|disagreement|cases|case|conflicts|conflict|arguments law?|laws?
+3: decide|decides|determine|determines|says|rules|see|sees|check|checks|judge|judges|ruling|make_sure if? law|laws goes?|is?|are? against|violates|violate|follow|follows|constitutional|unconstitutional|breaks|break|within|agree|agrees constitution? ; judicial review
+! make|makes|write|writes|pass|passes|create|creates|sign|signs|veto|vetoes law|laws|bills ; enforce|enforces|execute|executes|carry_out law|laws ; declare|declares war ; elect|elects president ; break|breaks|ignore laws ; arrest|arrests people|criminals ; command military
+
+q052 ctx=court,highest
+0: supreme court ; supreme ; scotus
+! federal court|courts ; district court|courts? ; appeals court? ; circuit court ; congress ; state court ; superior court ; high court ; president ; international court justice? ; state supreme court ; texas supreme court
+
+q053 ctx=seats,seat,justices,justice,judges,judge,members,supreme,court,people
+
+q054 ctx=justices,justice,judges,judge,members,votes,supreme,court,people
+
+q055 ctx=serve,term,time,they,long
+0: life ; lifetime ; whole|entire|rest life|lives ; until|till die|death|dead|pass_away ; forever
+1: life|lifetime|lifelong appointment|appointed|term|tenure|terms|position
+2: until|till retire|retirement|resign|retired|quit ; retirement ; until|till retire|retirement|resign die|death ; until|till die|death retire|retirement|resign
+! years ; term|terms ; until president|election|next? ; not life|forever ; half life ; mandatory retirement ; retirement age
+
+q056 loose
+! declaration|war independence ; join|joined party? ; political party
+0: independent|independence from? politics?|political? ; not influenced|pressured|controlled|affected|worried|depend politics|political|politicians|elections|president|reelection|anyone|outside|others ; free|away from? politics|political pressure?|influence? ; free from? pressure|influence ; impartial|unbiased|neutral|fair|nonpartisan|nonpolitical|apolitical
+1: limit|limits|avoid|prevent|reduce|stop|less|protect|without outside|political|politics|external influence|influences|pressure|interference ; avoid|prevent|limit politics ; avoid|no|prevent|limit|reduce influence|pressure|interference
+! independence day ; more|gain|have|increase|get|allow political?|outside? influence|power|pressure ; experience|experienced|smart|wise ; president wants|chooses|decides ; old ; money|save|cheaper ; tradition ; dependent ; not independent ; loyal|serve president|party
+
+q057 ctx=chief,justice,court,supreme
+
+q058 ctx=power,powers,federal,government,only
+0: print|make|printing|making|issue|create|produce paper? money|currency|bills|dollars ; print|printing money
+1: mint|coin|make|minting|coining|making|create|produce coins|money|coin|currency ; mint
+2: declare|declaring|make|making|declaration war
+3: create|have|raise|build|make|creating|having|raising|maintain|form|keep army|military|navy|forces|armed ; create|have national? armed forces
+4: make|sign|making|signing|create|negotiate|form|enter treaty|treaties
+5: set|make|create|decide|setting|making|handle|control|conduct|establish foreign policy|policies|relations|affairs ; foreign policy
+! provide? schooling|education|schools ; police|protection ; fire departments? ; driver license|licenses ; zoning ; land use ; collect|collects? taxes ; make|write|pass|enforce laws|law ; marriage license? ; run|hold elections ; build roads ; budget ; print newspapers
+
+q059 ctx=power,powers,states,state,only,local
+0: provide|give|run|control|offer|manage? schooling|education|schools|school public? education? ; public? education|schooling|schools ; education schools
+1: provide|give|have|run|offer? police|policing departments?|protection?|force? ; provide|give|offer protection police? ; protection police
+2: provide|give|have|run|offer? fire departments|department|protection|service|safety ; provide|give|offer safety fire? departments? ; safety fire departments ; firefighters
+3: give|issue|grant|provide|giving|issuing|make? driver|drivers|driving licenses|license|licence|licences
+4: approve|control|decide|regulate|make|set|approving? zoning land? use? ; approve|control|decide|regulate|set|manage land use? ; land use
+! print paper? money ; mint|coin|make coins|money ; declare war ; create|have|raise army|military|navy ; make|sign treaty|treaties ; foreign policy ; passport|passports ; citizenship ; make|issue|print money ; appoint judges ; immigration ; postal|post office|service
+
+q060 loose
+0: powers|power|rights|anything|everything|authority|whatever|things not given|listed|mentioned|granted|delegated|assigned|belong|belonging|in federal?|constitution? government? states|state|people people? ; states|state|people keep|get|have|has|hold|retain? powers|power|rights|anything|everything|authority|whatever not given|listed|mentioned|granted|delegated|assigned|belong federal|constitution|government ; remaining|other|rest|reserved|remainder powers|power|rights belong|go|given|reserved|kept|to? states|state|people ; reserve|reserves|reserved|leaves|leave powers|power|rights|rest states|state|people ; limit|limits federal government powers|power ; limit|limits powers|power federal government
+! right|rights vote ; end|ended|abolish|abolished slavery ; freedom speech|religion|press ; powers|power given? federal government ; bear arms ; give|gives federal|president|congress government? more? powers|power ; women vote ; taxes|tax ; powers states belong|given|go federal government? ; alcohol ; citizenship
+
+q061 ctx=governor
+
+q062 ctx=capital,city,state
+
+q063 loose
+0: citizens|citizen|people|persons|anyone|everyone|everybody|americans|you #18 older?|over?|up?|above? vote? ; #18 older|over|up|above|vote|years|year|and older?|vote?|old? ; #18 ; #26th amendment?
+1: not have? pay poll|tax|money|taxes|anything? tax? vote? ; no|not|without|eliminate|ban|ended|abolished poll taxes|tax vote? ; #24th amendment? ; vote free|without pay|paying|tax|poll?
+2: any|every|all? citizens|citizen vote ; women|woman vote ; women|woman men? right|allowed|able|vote vote? ; men|man women|woman vote ; #19th amendment?
+3: male citizens|citizen any|every|all race|races|color ; men|man|male any|every|all|different race|races|color ; any|every|all race|races|color men?|man?|male?|people?|citizens? vote? ; black|african men|man|people|americans vote ; race|color not matter|prevent|deny|denied|stop ; not deny|denied|prevent|stop race|color ; #15th amendment?
+! must|have pay poll|tax|money vote? ; pay poll? taxes? vote ; only men|whites|white|women|rich|landowners|property|democrats vote ; non|not citizens|citizen vote? ; immigrants|foreigners|residents|green_card vote ; bear arms ; freedom speech ; end slavery ; under|younger|less #18 ; must|have own property|land
+
+q064 ctx=only,just,vote,run,federal,office,elections,jury,serve
+0: citizens|citizen only? ; american citizens|citizen
+1: citizens|citizen us|america
+2: us citizens|citizen
+! residents|resident ; permanent? residents|resident ; green card holders? ; everyone|everybody|anyone|anybody ; non|not citizens|citizen ; immigrants|immigrant ; foreigners|foreigner ; people|persons ; men ; women ; visa holders? ; noncitizens|noncitizen ; undocumented ; citizens|citizen other|foreign|another|mexico|canada
+
+q065 ctx=freedom,freedoms,right,rights
+0: freedom? expression|express yourself?|themselves?|opinions?|ideas? ; right? express opinion?|yourself?
+1: freedom? speech ; speak freely? ; free speech
+2: freedom? assembly|assemble|gather|gathering peacefully? ; peaceful? assembly|protest ; right? protest peacefully?
+3: freedom|right? petition|petitioning government?
+4: freedom? religion|worship|religious|belief|beliefs freedom?|liberty? ; practice any? religion
+5: right? bear|carry|own|keep|have arms|guns|gun|weapons|firearms|firearm|weapon ; #2nd amendment ; bare arms ; gun rights
+! vote|voting ; run office ; jury ; work ; education ; health healthcare?|care? ; housing ; money ; freedom from? religion|speech ; drive|driving ; federal job|jobs ; citizenship ; food ; passport ; free health|college|education|housing|food
+
+q066 ctx=american,loyalty,pledge,allegiance,show
+0: us|america ; country|nation ; our? country|nation
+1: flag us?|american?
+! president ; constitution ; congress ; government ; military|army ; god ; king ; state|governor ; statue liberty ; declaration independence ; states|state flag
+
+q067 loose ctx=promise,promises,oath
+0: give_up|renounce|renouncing|giving_up|abandon|stop|leave|end|no|not|drop loyalty?|loyal?|allegiance?|citizenship? other|foreign|another|old|previous|former|any countries?|country?|citizenship?|allegiance?|nations?|loyalty? ; give_up|renounce|giving_up loyalty|allegiance|citizenship
+1: defend|support|protect|uphold|defending|supporting|protecting constitution laws? ; defend|support|protect constitution
+2: obey|follow|respect|obeying|following|abide laws|law us?|country?
+3: serve|join|fight|serving|bear military|army|armed|arms|war|forces|navy forces?|needed?|necessary?
+4: serve|help|serving|helping|work|important|service nation|country|us|government|america|national|civilian ; important work country?|nation?
+5: loyal|loyalty|faithful|allegiance|true|faith us|country|america|nation|flag? ; loyal|loyalty
+! vote|voting ; pay|paying taxes|tax ; loyal|loyalty other|foreign|old|home|another|my country|countries|nation ; loyal|loyalty president|king|party ; speak|learn english ; obey|follow president ; jury ; keep|remain|stay loyalty|loyal|citizenship other|old|foreign|former|home countries|country ; buy|own house|car ; break|ignore|disobey laws|law ; attack|change constitution ; destroy|leave us|country|america
+
+q068 loose
+0: born|birth us|here|america|country|soil|territory? #14th?|amendment? ; birth|born ; birthright
+1: naturalize|naturalized|naturalization|naturalizing ; apply|applying citizenship|naturalization ; pass|passing|take|taking civics|citizenship|naturalization test|interview|exam
+2: derive|deriving|derived|inherit|get|through|from|acquire citizenship? parents|parent|mother|father ; derive|deriving|derived citizenship ; parents|parent citizens|citizen|naturalize|naturalized
+! marry|marrying|marriage ; buy|buying|pay|paying|purchase ; visit|visiting|visa ; work|working|job ; green card ; vote|voting ; living|live here|us|years ; born|birth outside|abroad|mexico|canada|another|other|foreign ; president gives|decides ; not born ; buy house|property|land ; asylum|refugee ; tourist
+
+q069 ctx=civic,participation,example,participate
+0: vote|voting elections?|election?
+1: run|running|campaign|campaigning public? office|president|mayor|congress|senate|governor|election|council
+2: join|joining|support|belong|being|member political|a|democratic|republican|democrat party|republicans? ; join|joining party
+3: help|helping|work|working|volunteer|volunteering|join|assist campaign|campaigns|political campaign?|campaigns?
+4: join|joining|help|volunteer civic|civil|citizens group|organization|club|groups|association|organizations
+5: join|joining|help|volunteer|volunteering|serve community|neighborhood|local group|organization|club|groups|association|organizations|center|? ; community? volunteer|volunteering|service community?
+6: give|giving|tell|telling|share|sharing|express|expressing elected?|government? official|officials|senator|congressman|representative|politician|politicians|leader|leaders|president|mayor my|your|opinion|opinions|think|ideas opinion? ; give|giving|share|express|tell opinion|opinions elected?|government? official|officials|senator|congressman|representative|politician|politicians|leader|leaders|president|mayor
+7: contact|contacting|call|calling|write|writing|email|emailing|meet|meeting|talk|talking|speak elected?|government?|public? official|officials|senator|senators|congressman|congresswoman|representative|representatives|politician|politicians|mayor|governor|president
+8: support|supporting|oppose|opposing|protest|protesting|advocate|speak_out issue|issues|policy|policies|law|laws ; support|oppose|opposing policy|issue ; support oppose issue|policy ; protest|protesting peacefully?
+9: write|writing|send|sending newspaper|newspapers|editor|paper|letter newspaper?|newspapers?|editor?
+! watch|watching tv|television|movies|sports|football|news ; go|going shopping|shop|work|school|movies|beach|party|church ; sleep|sleeping ; read|reading newspaper|book|books|news? ; buy|buying newspaper|house|car|? ; pay|paying taxes|rent|bills ; travel ; work|working ; drive|driving ; ignore|avoid voting|vote|issue|issues ; eat|eating
+
+q070 ctx=serve,country,serving
+0: vote|voting elections?|election?
+1: pay|paying|file|filing federal|income? taxes|tax
+2: obey|obeying|follow|following|respect law|laws|rules
+3: serve|service|serving|join|joining|enlist|enlisting|being|be military|army|navy|marines|forces|air_force|armed|coast_guard|soldier forces? ; military service? ; enlist
+4: run|running public?|political? office|president|mayor|congress|senate|governor
+5: work|working|job local?|state?|federal? government|public_service ; work|working local|state|federal government? ; government job|work|jobs|employee
+! break|breaking|ignore|disobey law|laws ; avoid|avoiding|evade|evading|cheat|skip taxes|tax|draft|voting ; watch|watching tv|news|sports ; travel|traveling ; buy|buying house|car|things ; sleep|sleeping ; shop|shopping ; make|earn money ; run away|marathon|business ; work|working home|restaurant|store|hard? ; start business
+
+q071 loose
+0: required|requirement|require|requires|mandatory|obligation|obligatory law|legal|legally ; law requires|says ; ^=law ; against law not ; mandatory
+1: fund|funds|funding|pay|pays|support|supports|finance|finances|money|pays_for|help|helps government|roads|schools|military|services|programs|country|federal|nation|public government?|services?
+2: constitution requires|says ; required constitution ; #16th amendment ; ^#16th
+3: civic|civil|citizen|citizens|our? duty|responsibility|obligation ; duty|responsibility
+! not required|mandatory|obligation|duty|law|pay ; optional|voluntary|choice ; get|become|make rich|money ; refund ; pay|pays president|king|queen|church ; to_be citizen ; #14th|#18th|#19th|#13th amendment ; fund|support|pay state|city|campaign|church|foreign government?|governments? ; foreign countries ; tradition
+
+q072 loose
+0: required|requirement|require|requires|mandatory|obligation|obligatory law|legal|legally ; law requires|says ; ^=law ; mandatory
+1: civic|civil|citizen|citizens|our? duty|responsibility|obligation ; duty|responsibility
+2: make|makes|keep|keeps draft fair|fairer|equal needed? ; draft fair|fairer|equal ; fair draft ; fairness draft?
+! draft unfair|unequal ; not required|mandatory|obligation|duty|law|fair ; optional|voluntary|choice ; money|paid|pay ; vote|voting ; draft unfair ; get job|money|citizenship|license ; travel ; to_be citizen ; avoid|escape draft ; tradition ; exercise|fitness ; women
+
+q073 ctx=reason,came,america,seeking,seek,find,look,looking,want,wanted,more,better,new,life,get
+0: freedom|free|freedoms|liberty
+1: political freedom|liberty|freedoms|liberties|reasons|rights
+2: religious|religion freedom|liberty|freedoms|reasons|rights? ; freedom religion|worship ; practice|practicing their? religion ; religion
+3: economic|economy|business|financial|job|work|money opportunity|opportunities|reasons ; economic|better|more|business|job|new opportunity|opportunities ; better economy|jobs|life opportunities? ; land opportunity
+4: escape|escaping|avoid|flee|fleeing|run_away|get_away|leave persecution|oppression|tyranny religious? ; persecution ; escape|flee religious|political persecution
+! gold ; war ; slavery ; vacation|tourism ; weather|climate ; communism ; king ; to? persecute people? ; school|education ; taxes ; civil rights ; conquer ; oil ; escape freedom|liberty|religion ; pay taxes
+
+q074 ctx=indian,lived,people,tribes,tribe
+0: american? indians|indian ; indian tribes?
+1: native|natives americans|american|people|peoples|tribes|tribe|indians ; indigenous people|peoples|americans|tribes ; first nations|americans|peoples
+! europeans|european ; africans|african ; asians|asian ; pilgrims|pilgrim ; colonists|colonist|colonizers ; british|english ; spanish|spaniards ; vikings ; mexicans|mexican ; nobody|noone ; immigrants ; chinese ; south? asian indians ; indians from? india ; india ; puritans ; columbus ; french ; settlers ; americans ; african americans
+
+q075 ctx=group,people,taken,sold,slaves
+0: africans|african people? ; black|enslaved africans
+1: people|persons|men|those africa
+! native? americans|american ; american? indians|indian ; europeans|european ; asians|asian ; chinese ; mexicans|mexican ; irish ; british|english ; pilgrims ; jews|jewish ; indians india? ; south africans? ; spanish ; colonists ; africans from? europe ; africa americans ; immigrants ; women ; americans
+
+q076 ctx=war,americans,win,independence,fought,american,america
+0: american? revolution ; american revolution war
+1: american? revolutionary war? ; revolution war ; war revolution
+2: war american? independence|freedom ; independence war
+! civil war ; war #1812 ; worldwar #1|#2? ; cold war ; french indian war? ; mexican american? war? ; spanish american? war ; french revolution ; russian revolution ; industrial revolution ; vietnam war? ; korean war? ; gulf war ; mexican revolution ; american civil war ; world war
+
+q077 ctx=reason,because,british,britain,england,americans,king,colonists,colonies,declared
+0: high|higher|unfair|too_many|too_much|heavy|expensive|more|excessive taxes|tax|taxation ; taxes|tax|taxed too? high|unfair|much|many
+1: tax|taxes|taxation|taxed without|no|not representation|represent|represented|consent|vote|voice
+2: british? soldiers|troops|army stayed|stay|staying|living|lived|slept|sleeping|live|quartered|boarded|boarding|quartering|housed|in americans?|colonists?|peoples?|their? houses|homes|house|home ; quartering|boarding|housing british? soldiers|troops|army? ; quartering act? ; soldiers|troops americans|colonists|peoples houses|homes
+3: not|no|without|lack|wanted|want self government|rule|governing|governed ; self government|rule ; not govern themselves ; not|no|without|lack representation|voice|say parliament?|government?
+4: boston massacre
+5: boston? tea party ; tea act|tax
+6: stamp act|tax
+7: sugar act|tax
+8: townshend acts|act|taxes
+9: intolerable|coercive acts|act|laws
+! low|lower|no taxes ; slavery ; civil war ; gold ; land france? ; women rights|vote ; oil ; communism ; king_george_washington ; had self government ; taxation with representation ; religion ; german|french soldiers ; louisiana purchase ; civil rights act ; pearl harbor ; american|patriot soldiers stayed british? houses|homes
+
+q078 ctx=declaration,independence,wrote
+0: thomas|tom|t? jefferson ; jefferson thomas
+! george? washington ; benjamin|ben? franklin ; john? adams ; abraham? lincoln ; james? madison ; alexander? hamilton ; john hancock ; jefferson davis ; william|bill jefferson clinton? ; samuel? adams ; george? jefferson_washington ; martin luther king ; george|john|james|william|joe|joseph|peter|benjamin jefferson
+
+q079 ctx=adopted,declaration,independence,year,day,date
+
+q080 ctx=event,events,important,american,revolution,revolutionary,war
+0: battle? bunker hill
+1: declaration independence? signed?|signing? ; signing declaration independence? ; independence declared
+2: washington|washingtons crossing|crossed|crosses|crossing_of delaware river? ; crossing delaware river? ; battle? trenton ; washington delaware
+3: battle? saratoga
+4: valley forge encampment?|winter?|camp?
+5: battle? yorktown surrender?|british? ; british? surrender|surrendered yorktown ; siege yorktown
+! gettysburg ; pearl harbor ; fort? sumter ; antietam ; emancipation proclamation ; vicksburg ; battle? bulge ; waterloo ; new orleans ; d day ; normandy ; louisiana purchase ; alamo ; surrender? appomattox ; civil war ; bill rights ; washington dc? ; boxer|french rebellion|revolution ; assassination lincoln?
+
+q081 ctx=original,state,states,colony,colonies
+
+q082 ctx=document,founding,written
+! declaration independence? ; bill rights ; emancipation proclamation ; federalist papers ; articles confederation ; magna carta ; mayflower compact ; gettysburg address ; amendment|amendments ; texas|state constitution ; louisiana purchase
+
+q083 ctx=writer,writers,federalist,papers,wrote
+0: james|j|jim? madison
+1: alexander|alex|a? hamilton
+2: john|j? jay
+3: publius
+! thomas? jefferson ; george? washington ; benjamin|ben? franklin ; john? adams ; abraham? lincoln ; john marshall ; james monroe ; patrick henry ; john hancock ; samuel adams ; aaron burr ; thomas paine ; john madison|hamilton ; dolley madison ; publicus
+
+q084 loose
+0: help|helped|helps|explain|explained|explains people?|americans?|citizens?|public? understand|understanding|constitution|learn constitution? ; explain|explained|explains|explaining constitution ; people understand|understood constitution
+1: support|supported|supporting|supports|promote|promoted|convince|convinced|persuade|persuaded|encourage|encouraged|help|helped|defend|defended|argue|argued|gain|get|for people?|states?|passing|passage|ratify|ratification|ratifying|pass|approve|approval|adopt|adoption|accept|support? constitution ; ratify|ratification|pass|passing|passage|approve|approval|adopt constitution
+! oppose|opposed|against|stop|stopped|reject|rejected|criticize|criticized|prevent constitution? passing?|ratification? ; declare|declared independence|war ; ended|end|freed slavery|slaves ; explain|support|supported|supporting declaration|independence|king ; wrote|written|were constitution ; created money|banks ; made president
+
+q085 ctx=benjamin,franklin,was,famous,known,being,a
+0: found|founded|started|created|established|opened|made first? free? public? library|libraries ; first free? public? library|libraries ; free|public public? library|libraries
+1: first? postmaster general? us? ; first post office? master?|head?
+2: help|helped|co|coauthor|coauthored|drafted|edited write|wrote|draft|edit|writing|author? declaration independence
+3: inventor|invented|inventing|inventions|invention|inventer lightning?|electricity?|bifocals?|glasses?|rod?|stove?|things?|kite?|many? ; lightning rod ; bifocals
+4: us? diplomat|ambassador france? ; minister france ; diplomacy|diplomat france? ; diplomat paris
+! president ; #1st|#2nd|#3rd|#4th|#5th president ; general army? ; freed slaves ; wrote constitution|federalist ; first secretary treasury|state ; invented light|telephone|airplane|car|bulb bulb? ; commander army ; chief justice ; king ; vice president ; actor ; governor ; louisiana purchase ; secretary treasury|state ; hundred dollars? bill?
+
+q086 ctx=george,washington,was,famous,being,he,us,our
+0: father country|nation|us|america ; father his|this|the country
+1: #1st president ; president #1st
+2: general|commander|commanded|led|leader|lead|leading|chief continental? army|troops|forces ; general revolutionary|revolution war? ; general continental army? ; led|leader|commander continental|revolutionary|revolution army|war ; commander chief continental? army
+3: president|led|leader|head|presided|chairman over? constitutional|constitution convention
+! father constitution ; #2nd|#3rd|#4th|#5th|#16th|#32nd president ; wrote|writer declaration|constitution|federalist independence? ; freed|free slaves ; invented|inventor ; louisiana purchase ; secretary state|treasury ; king ; general union|confederate|civil army|war? ; president civil|confederate|during war|states? ; gettysburg address ; confederate army|general ; vice president ; union army|general
+
+q087 ctx=thomas,jefferson,was,famous,being,he,us
+0: write|wrote|writer|author|authored|writing|written|drafted declaration independence ; declaration independence author|writer
+1: #3rd president ; president #3rd
+2: double|doubled|doubling|expand|expanded|bought|buy|buying|purchase|purchased size?|country?|territory?|land? louisiana purchase?|territory? ; double|doubled size|country|land|territory|nation country?|us? ; louisiana purchase
+3: #1st secretary state ; secretary state
+4: found|founded|founder|started|created|established|founding university|uva virginia? ; university virginia
+5: write|wrote|writer|author|authored virginia? statute|law religious|religion freedom? ; virginia statute religious? freedom? ; statute religious freedom
+! #1st|#2nd|#4th|#5th|#16th president ; father constitution ; wrote|writer|author constitution|federalist ; freed|free|emancipation slaves|proclamation ; general army? ; invented|inventor ; first secretary treasury ; secretary treasury ; king ; bought alaska|texas|florida ; founded|university texas|harvard|yale|pennsylvania ; commander army ; civil war ; postmaster ; bank
+
+q088 ctx=james,madison,was,famous,being,he,us,during
+0: father constitution
+1: #4th president ; president #4th
+2: president war? #1812 war? ; president #1812 ; led war #1812
+3: write|wrote|writer|writers|author|authors|authored|coauthor|coauthored|written federalist papers?
+! father country ; #1st|#2nd|#3rd|#5th|#16th president ; wrote|writer|author declaration independence? ; secretary treasury ; freed|free slaves ; general army? ; louisiana purchase ; invented|inventor ; president civil|revolutionary|worldwar war? ; anti federalist papers ; king ; chief justice ; bank
+
+q089 ctx=alexander,hamilton,was,famous,being,he,us
+0: #1st? secretary treasury ; #1st treasury secretary ; treasury secretary
+1: write|wrote|writer|writers|author|authors|authored|coauthor|coauthored|written federalist papers?
+2: help|helped|establish|established|founded|created|create|started|set_up|founder establish?|create?|start?|found? #1st? bank|national us? ; #1st|national bank us?
+3: aide|aid|assistant|helped|assisted|aid_de_camp|aide_de_camp|adviser|right_hand general? george? washington ; washington|washingtons aide|assistant
+4: member|part|delegate|served continental congress ; continental congress member?|delegate?
+! president ; #1st|#2nd|#3rd|#4th president ; vice president ; secretary state|war|defense ; wrote|writer|author|signed declaration|constitution independence? ; father country|constitution ; general continental? army ; freed|free slaves ; invented|inventor ; king ; aide jefferson|lincoln|madison ; chief justice ; anti federalist papers
+
+q090 ctx=territory,bought,france,french,state
+0: louisiana purchase?|territory?|land?
+! alaska ; florida ; texas ; california ; oregon ; new orleans ; hawaii ; ohio ; quebec|canada ; puerto rico ; mississippi ; new mexico ; gadsden purchase ; guam
+
+q091 ctx=war,1800s,fought
+0: war? #1812 war?
+1: mexican american war? ; mexican war ; mexico war ; war mexico ; us mexico war
+2: american? civil war?
+3: spanish american war? ; spanish war ; war spain ; spain war
+! revolutionary|revolution war? ; american revolution|revolutionary war? ; worldwar #1|#2? ; korean|korea war? ; vietnam war? ; gulf war? ; cold war? ; french indian war? ; iraq war? ; afghanistan war? ; war independence
+
+q092 ctx=war,north,south,american,between,states
+0: civil ; war between states
+! revolutionary|revolution war? ; worldwar #1|#2? ; mexican american? war? ; spanish american? war? ; cold war? ; war #1812 ; korean|korea war? ; vietnam war? ; gulf war? ; french indian war? ; north south ; war independence
+
+q093 ctx=event,events,important,civil,war
+0: battle? fort? sumter ; attack fort? sumter
+1: emancipation proclamation? ; freeing|freed|free|freedom slaves|slave
+2: battle? vicksburg ; siege vicksburg
+3: battle? gettysburg ; gettysburg address
+4: sherman|shermans march sea? ; march sea
+5: surrender|battle|surrendered? appomattox court|courthouse? house? ; lee surrender|surrendered appomattox|grant?
+6: battle? antietam|sharpsburg sharpsburg?|antietam?
+7: lincoln|lincolns|abraham assassinated|killed|shot|assassination|murdered|death|died|dead|lincoln assassinated?|assassination?|shot?|killed? ; assassination|death|murder|killing abraham? lincoln|president
+! valley forge ; yorktown ; saratoga ; trenton ; bunker hill ; pearl harbor ; declaration independence ; boston tea|massacre party? ; louisiana purchase ; d day ; battle? bulge ; washington? crossing delaware ; washington assassinated|killed|shot ; kennedy assassinated? ; alamo ; hiroshima ; constitution ; bill rights ; grant surrendered
+
+q094 ctx=abraham,lincoln,was,famous,being,he,us
+0: free|freed|freeing|liberated|emancipated|release|released slaves|slave ; end|ended|ending|abolish|abolished|stopped|abolishing slavery ; emancipation proclamation? ; signed|wrote|issued emancipation proclamation?
+1: save|saved|saving|preserve|preserved|preserving|keep|kept|united|unified union|country|nation|us|north|together ; preserved|saved|kept union|country together?
+2: lead|led|president|leader|leading country?|nation?|union?|north?|during? civil war ; civil war president|leader
+3: #16th president ; president #16th
+4: deliver|delivered|gave|give|wrote|said|speech|made? gettysburg address|speech ; gettysburg address
+! #1st|#3rd|#15th|#17th|#14th|#32nd|#6th|#60th president ; father country|constitution ; wrote|writer declaration|constitution independence? ; led|president|during revolutionary|worldwar|#1812 war? ; louisiana purchase ; invented|inventor ; general army? ; started|kept|supported|owned slavery|slaves ; president confederacy|confederate|south states? ; king ; destroyed|divided|left union ; led south|confederacy|confederate
+
+q095 loose
+0: free|freed|freeing|liberated|emancipated|release|released slave|slaves ; end|ended|ending|abolish|abolished|stopped slavery ; freedom|liberty slaves
+1: free|freed|freeing|liberated|emancipated slaves|slave confederacy|south
+2: free|freed|freeing|liberated|emancipated slaves|slave confederate|rebel|rebelling|southern states|state
+3: free|freed|freeing|liberated|emancipated slaves|slave most? southern|south states?
+! gave|women|give women|men|blacks? vote|right ; declared|gave independence|war ; free|freed slaves|slave north|northern|union states? ; started|created|allowed|legalized|kept slavery|war ; ended|stopped|end war|civil ; freed|free america|colonies|country|us|americans|colonists|women from?|britain? ; citizenship|citizens ; created government ; bought louisiana ; enslaved|captured people?|africans?|slaves?
+
+q096 ctx=war,ended,slavery,us,american
+0: civil
+! revolutionary|revolution war? ; worldwar #1|#2? ; mexican american? war? ; spanish american? war? ; cold war? ; war #1812 ; vietnam war? ; korean|korea war? ; french indian war? ; war independence ; gulf war?
+
+q097 ctx=amendment,number,constitution
+0: #14th amendment? ; amendment? #14 amendment?
+
+q098 ctx=year,war,men,vote,right,passed
+0: after|following|end civil war ; civil war ended|end|over
+1: during? reconstruction era?|period?
+2: #15th amendment? ; #15 amendment ; amendment #15
+3: #1870
+! before|during civil war ; after|during worldwar|revolutionary|revolution|cold|korean|vietnam|independence war?|#1?|#2? ; before reconstruction ; great depression ; war #1812 ; after independence ; civil rights movement|act ; always ; never
+
+q099 ctx=leader,women,womens,rights,movement
+0: susan? b? anthony
+1: elizabeth? cady? stanton
+2: sojourner truth? ; sojourner
+3: harriet? tubman
+4: lucretia? mott ; lucretia
+5: lucy stone
+! rosa parks ; martin luther king ; eleanor roosevelt ; hillary clinton ; betsy ross ; harriet beecher|stowe stowe? ; amelia earhart ; abigail adams ; martha washington ; helen keller ; marie curie ; queen elizabeth|victoria ; elizabeth warren|taylor ; clara barton ; frederick douglass ; mark anthony ; marc anthony ; emma stone ; gloria steinem ; ruth bader? ginsburg ; susan sarandon|collins ; sharon stone ; abraham? lincoln
+
+q100 ctx=war,1900s,fought,the
+0: worldwar #1|#1st ; #1st worldwar ; great war
+1: worldwar #2|#2nd ; #2nd worldwar
+2: korean|korea war? ; war korea
+3: vietnam|vietnamese war? ; war vietnam
+4: persian? gulf war? ; war persian? gulf ; desert storm ; operation desert storm
+! civil war? ; revolutionary|revolution war? ; american revolution ; war #1812 ; mexican american? war? ; spanish american? war? ; french indian war? ; worldwar #3|#3rd ; #3rd worldwar ; war independence ; afghanistan war? ; war afghanistan|terror|iraq ; iraq war? ; star wars ; cold war
+
+q101 loose ctx=enter,joined,entered,because
+0: germany|germans|german attack|attacked|attacking|sank|sunk|sinking|bombed|torpedoed|sinking|submarines|boats|sink american?|us?|civilian?|our?|merchant?|passenger? ships?|ship?|lusitania?|boats?|submarines? ; attack|attacked|attacks|sinking|sank american?|us?|our?|civilian? ships|ship|lusitania germany?|germans?  ; german submarines|submarine ; ships attacked|sunk germany|germans
+1: support|help|helped|helping|supporting|aid|join|joined|assist|defend allied|allies|england|france|britain|italy|russia|english|french|british powers?|england?|france?|italy?|russia?|britain?|countries?
+2: oppose|fight|against|stop|opposing|fighting|defeat|defeating|beat|resist central|germany|germans|austria|austrian|ottoman|bulgaria powers?|germany?|austria?|hungary?|austro?|ottoman?|empire?|bulgaria?|turkey?
+! pearl harbor|japan? ; japan|japanese attacked?|attack?|bombed? ; hitler|nazis|nazi ; stop|end|spread|against communism|spread ; slavery ; support|help|join|joined central|germany|germans|axis|austria|ottoman powers? ; oppose|fight|against|attack allies|allied|england|france|britain|russia|italy powers? ; independence ; terrorists|terrorism ; oil ; soviet union ; axis powers? ; holocaust ; us|america|we attacked|sank germany|german ships? ; england|britain|british|russia|russians|france|french|italy attacked|sank us?|american? ships
+
+q102 ctx=year,women,vote,right,amendment,passed
+0: #1920
+1: after|following|end worldwar #1|#1st ; after|following #1st worldwar ; worldwar #1|#1st ended|over
+2: #19th amendment? ; #19 amendment ; amendment #19
+! after|before|during worldwar #2|#2nd ; before|during worldwar #1 ; after|during|before civil|revolutionary|cold|vietnam|korean war ; during #1st|#2nd worldwar ; reconstruction ; great depression ; always ; never ; civil rights movement|act
+
+q103 loose
+0: longest|long|worst|biggest|largest|greatest|deepest|severe economic|economy|financial recession?|depression?|crisis?|downturn?|collapse?|history? modern?|history? ; longest|long|worst|biggest|largest|greatest recession|economic|crisis|downturn|depression|collapse modern?|history? ; economic|economy|financial|money crisis|recession|collapse|collapsed|downturn|crash|crashed|bad|depression|disaster
+! war|worldwar ; short|shortest|small|mild recession|economic economic?|recession? ; economic|economy growth|boom|good|success|expansion ; mental|sadness|sad|illness|depressed ; disease|pandemic|flu ; hurricane|storm|earthquake ; mountain|hole|valley ; longest|biggest war ; president ; civil war ; drought ; movement
+
+q104 ctx=year,started,start,market
+0: great|wall_street|market crash #1929? ; october? #1929 ; crash #1929
+1: stock market crash|crashed|collapse|collapsed|fell #1929? ; stocks crashed|crash|collapsed ; wall street crash|crashed #1929?
+! after|during|before worldwar|civil|cold|vietnam #1|#2?|war? ; #1941 ; pearl harbor ; after|before stock? market? crash? #1929 ; car|plane|airplane|train crash ; real_estate|housing market crash ; stock market boom ; new deal
+
+q105 ctx=president,during,war,great,depression
+0: franklin|f? d|delano? roosevelt ; fdr
+! theodore|teddy|ted roosevelt ; eleanor roosevelt ; harry? truman ; herbert? hoover ; dwight? eisenhower ; woodrow? wilson ; abraham? lincoln ; john? kennedy ; winston? churchill ; benjamin? franklin ; calvin? coolidge ; jfk ; george washington ; ronald reagan ; hitler ; tr ; quentin|kermit|james|john|george roosevelt ; franklin pierce
+
+q106 loose ctx=enter,joined,entered,because,attacked,attack
+0: bombing?|bombed?|attack?|attacked?|attacks? pearl harbor|harbour bombing?|bombed?|attack?|attacked?|japan?|japanese?
+1: japan|japanese|japans attack|attacked|bombed|bombing|attacks|bomb us?|america?|pearl?|harbor?|hawaii?|navy?
+2: support|help|helped|helping|supporting|aid|join|joined|assist|defend allied|allies|england|france|britain|russia|english|french|british powers?|england?|france?|russia?|britain?|countries?
+3: oppose|fight|against|stop|opposing|fighting|defeat|defeating|beat|resist axis|germany|japan|italy|hitler|nazis|nazi|germans|japanese powers?|germany?|italy?|japan?|nazis?|hitler?
+! germany|germans attacked|sank|bombed us?|american?|civilian?|ships?|ship? ; stop|spread|against communism|spread ; lusitania ; slavery ; oppose|fight central powers? ; support|help|join|joined axis|germany|japan|japanese|italy|hitler|nazis powers? ; oppose|fight|against|attack allies|allied|england|france|britain|russia powers? ; #911|terrorists|terrorism ; independence ; china|chinese|russia|russians|korea|england|british|france|italy|vietnam attacked|bombed|attack pearl?|harbor?|us? ; oil ; us|america|we attacked|bombed japan|pearl|hiroshima harbor? ; kuwait ; central powers?
+
+q107 ctx=dwight,eisenhower,was,famous,being,he,us,during
+0: general|commander|led|leader|commanded worldwar #2|#2nd ; general|commander #2nd worldwar ; general|commander allied|army|allies|supreme forces?|army?|commander?|worldwar?|#2? ; d day general|commander|leader ; supreme commander ; worldwar #2 general|commander
+1: president end?|ended?|ending?|during?|korean korean?|war? ; president korean|korea war ; end|ended|ending korean|korea war
+2: #34th president ; president #34th
+3: sign|signed|create|created|built|made|started|build|building federal? aid? interstate? highway|highways|interstate act?|system? #1956? ; interstate highway? system|highways|highway ; federal aid? highway act?
+! #33rd|#35th|#32nd|#16th|#1st|#3rd|#43rd|#24th president ; general|president during? worldwar #1|#1st ; general civil|korean|vietnam|revolutionary|confederate war? ; president vietnam|civil|worldwar|gulf war?|#1?|#2? ; started korean war ; new deal ; first president ; freed slaves ; louisiana purchase ; civil rights act ; vice president ; general vietnam ; invented|inventor ; railroad|railway ; king ; signed declaration|constitution|treaty independence?
+
+q108 ctx=rival,main,cold,war,country
+0: soviet|soviets union?|russia?
+1: ussr
+2: russia|russians|russian federation?
+! prussia ; china|chinese ; germany|germans ; japan|japanese ; cuba ; north? korea ; vietnam ; england|britain ; iraq ; iran ; mexico ; france ; italy ; canada ; european union ; ukraine ; poland ; spain ; union ; confederacy
+
+q109 loose ctx=concern,main
+0: communism|communist|communists|communisms spread?|expansion?|countries?|ideology? ; spread|spreading|expansion|expanding communism|communist
+1: nuclear|atomic|atom|nukes war|weapons|attack|bomb|bombs|missiles|conflict|threat|arms|race|annihilation
+! slavery ; terrorism|terrorists ; capitalism|democracy ; independence ; civil war ; cold weather ; climate ; oil ; hitler|nazis|germany ; immigration ; economy|depression ; taxes ; spread|expansion democracy|capitalism|freedom ; nuclear energy|power|family ; support|promote|help communism|communist ; drugs
+
+q110 loose ctx=enter,because
+0: stop|prevent|fight|against|contain|stopping|end|oppose|avoid|defeat|resist|block|halt|limit spread?|expansion?|spreading? communism|communist|communists countries?|spread?|spreading? ; communism spreading|spread|stop|expansion ; containment|contain communism?
+! spread|support|help|promote|start|expand|join communism|communist ; stop|end|fight terrorism|slavery|hitler|nazis|germany|democracy|capitalism|japan ; pearl harbor ; oil ; support|help north korea|vietnam ; kuwait ; independence ; money ; attacked us|america ; stop|spread democracy|freedom ; revenge ; land
+
+q111 = q110
+
+q112 loose
+0: fought|fight|fights|end|ended|ending|stop|stopped|fighting|against|work|worked|oppose|opposed|tried|helped|eliminate end?|stop?|against?|to? racial?|race?|racist? discrimination|segregation|racism|inequality|racial ; fought|fight|fights|end|ended|worked|gave|got|demanded|fighting|won|for equal|equality|civil|same rights?|treatment?|blacks?|african?|races?|racial?|americans?|everyone?|people? ; racial equality|justice ; equal rights
+! supported|support|started|promoted|promote|increase|increased|continue|continued|kept|created|allowed|for racial|discrimination|segregation|racism discrimination? ; end|ended|stopped slavery|war|communism|taxes ; freed|free slaves ; women vote ; independence britain? ; right|rights bear|women|worker|workers arms? ; declared war ; fought|against|opposed|stop|ended civil|equal rights ; end|ended civil war
+
+q113 loose ctx=martin,luther,king,was,he,famous,leader,for
+0: fought|fight|fighting|leader|led|lead|worked|work|activist|leading civil rights|right movement?|leader?|activist? ; civil rights leader?|movement?|activist?
+1: worked|work|fought|fight|fighting|wanted|working|promoted equality|equal|rights|treatment|justice rights?|treatment? americans|everyone|people|blacks|rights|races ; equality everyone?|americans?|people?|races? ; end|ended|against|fought|stop|fighting racial|segregation|discrimination|racism|race discrimination?|segregation?
+2: not judge|judged color skin but? content? character? ; not judged race|skin|color ; judge|judged content character not? color? skin? ; i have dream speech? ; dream speech
+! president ; freed|free slaves ; ended|end slavery|war ; emancipation proclamation ; invented|inventor ; general ; wrote|signed declaration|constitution|federalist independence? ; king ; protestant reformation ; senator|governor|judge ; against|opposed|stopped civil|equal|equality rights? ; supported|support|promoted segregation|racism|discrimination ; judged people? color ; judge|judged people?|skin|color skin?|color? ; women vote ; gettysburg address ; civil war ; baseball|music|sports|actor
+
+q114 loose ctx=enter,because,saddam,hussein
+0: force|forced|remove|drive|push|get|kick|expel|make|pull iraqi|iraq|iraqis|saddam|iraqs military|army|troops|soldiers|forces? out|from|leave|away kuwait ; stop iraq|iraqi|saddam|iraqs invasion|invading|invade|taking kuwait ; iraq|iraqis|iraqi|saddam|hussein invaded|invade|attacked|invasion|invading|occupied kuwait ; liberate|free|defend|protect|help|save|liberation|invasion kuwait|kuwaitis
+! oil ; communism ; #911|terrorists|terrorism|september attack? ; force|remove|expel|push iran|iranian|kuwait|kuwaiti|american|us|afghanistan military?|army?|troops? iraq|iran|kuwait?|afghanistan ; help|support|defend|protect iraq|iran|saddam ; pearl harbor ; weapons mass? destruction? ; afghanistan|taliban ; israel ; saudi arabia ; kuwait|kuwaitis invaded|attacked iraq ; vietnam ; get iraq|iraqis into|invade kuwait ; help|support iraq|saddam invade|take|attack kuwait ; bin laden ; invade|attack|conquer kuwait
+
+q115 loose ctx=event,happened,major,september,2001,11,day,al,qaeda,people,died,killed
+0: terrorist|terrorists|terrorism|terror|al_qaeda|bin_laden attack|attacked|attacks|bombed us?|country?|new?|york?|world? ; us|america|new_york|country attacked|attack terrorists|terrorist|terrorism ; terrorist|terror attack|attacks
+1: terrorists|planes|plane|airplanes|airplane|they|hijackers|attack|hijacked|attacks? took?|over?|hijacked?|two?|planes?|airplanes?|crashed?|crash?|flew?|hit?|into?|destroyed?|crashing? world trade center|centers|buildings|towers new?|york?|city? ; twin towers attacked|attack|fell|destroyed|hit|collapsed|crashed|plane|planes|down|attacks ; planes|plane|airplanes|airplane|terrorists|attack|attacked|hijackers|attacks|destroyed crashed?|crash?|flew?|hit?|into?|destroyed? twin|two|new_york towers ; world trade center attacked|attack|fell|destroyed|hit|collapsed|crashed|attacks|bombing?
+2: terrorists|planes|plane|airplanes|airplane|they|hijackers|attack|attacked|attacks took?|over?|hijacked?|plane?|airplane?|crashed?|crash?|flew?|hit?|into? pentagon arlington?|virginia? ; pentagon attacked|attack|hit|crashed
+3: terrorists|planes|plane|airplanes|airplane|they|hijackers took?|over?|hijacked?|plane?|airplane?|aimed?|originally?|washington?|dc?|crashed|crash field? pennsylvania ; flight #93 crashed? pennsylvania?
+! pearl harbor|harbour ; japan|japanese attack|attacked|bombed ; war started? ; russia|russians|germany|germans|china|iraq|iraqis|soviet|korea|vietnam attack|attacked|bombed|bombing ; hurricane|earthquake|tornado|flood ; election ; assassination|assassinated ; stock market crash? ; moon landing ; civil war ; shooting ; plane|planes crashed ocean|california|texas|white|house ; statue liberty attacked|destroyed ; oklahoma bombing? ; us|america|we attacked iraq|afghanistan ; lincoln|kennedy
+
+q116 ctx=war,conflict,military,after
+0: global? war terror|terrorism|terrorists
+1: war? afghanistan war? ; afghan war ; afghanistan
+2: war? iraq war? ; iraqi war ; iraq
+! vietnam war? ; korean|korea war? ; persian? gulf war? ; worldwar #1|#2? ; civil war ; cold war? ; war ukraine ; desert storm ; revolutionary war? ; war iran ; spanish american? war? ; war #1812 ; pearl harbor ; war drugs|poverty ; war? kuwait ; star wars ; iran
+
+q117 ctx=tribe,tribes,indian,indians,nation,native,american,people
+1: blackfoot
+5: ojibwe|ojibwa|ojibway
+11: inuit
+15: navaho|navajos|dine
+18: pueblos
+22: dakota
+23: tetons
+! aztec|aztecs ; maya|mayan|mayans|mayas ; inca|incas|inkas ; zulu ; maori ; african|africans ; american|indian|native_american ; hindu ; hawaiian|hawaiians ; viking|vikings ; mexican|mexicans ; aborigines|aboriginal ; pilgrims|pilgrim ; colombian ; toltec|olmec ; greek ; bengali|punjabi
+
+q118 ctx=example,american,innovation,invention,inventions,the
+0: light bulb|bulbs ; lightbulb|lightbulbs ; electric light bulb?
+1: automobile|automobiles|car|cars|auto|autos ; internal? combustion engine ; model_t
+2: skyscraper|skyscrapers ; tall|high buildings|building|rise
+3: airplane|airplanes|plane|planes|aeroplane|aircraft ; first flight ; flying machine
+4: assembly line|lines
+5: land|landed|landing|walk|walking|walked|going|went moon ; moon landing ; man moon ; apollo #11?
+6: integrated circuit|circuits ; ic|ics ; microchip|microchips ; computer|silicon chip|chips
+! airport ; wheel ; paper ; gunpowder ; printing press ; fire ; compass ; steam engine ; landing|land|walk mars|venus|sun ; bicycle ; pizza ; penicillin ; dynamite ; telescope ; eiffel tower ; pyramids|pyramid ; radio ; train|trains ; pasta ; great wall ; vaccine
+
+q119 ctx=capital,city,district,columbia
+0: washington dc ; washington district columbia ; dc ; washington ; district columbia
+! new york city? ; philadelphia ; los angeles ; boston ; chicago ; texas ; washington state ; seattle ; san francisco ; white house ; capitol building|hill ; houston ; virginia ; maryland ; albany ; washington new|oregon|virginia york? ; state washington ; america ; london
+
+q120 ctx=harbor,city,harbour,island,near,the,it's,state,off,coast
+0: new york harbor?|city?|state?|bay? ; nyc ; ny
+1: liberty island new?|york? ; new jersey ; near new york city? ; near? hudson river? ; ellis? =liberty island
+! washington dc? ; paris ; france ; philadelphia ; boston ; chicago ; california ; ellis island ; los angeles ; san francisco ; miami|florida ; texas ; pennsylvania ; long|staten|coney|rhode island ; london ; las vegas ; new hampshire|mexico|orleans|england ; virginia ; delaware|mississippi|potomac river ; pearl|boston harbor ; statue liberty
+
+q121 loose ctx=stripes,stripe,represent,represents,stand,flag,there,were,each,one,symbolize
+0: #13? original colonies|colony|states ; #13? first|#1st colonies ; #13 colonies|colony|states ; represent #13 colonies|states
+1: represent|represents|stand|stands|symbolize|symbolizes original|first|#1st|#13 colonies|colony|states ; original colonies|colony|states
+! #1st secretary ; #50 states|colonies ; #13 presidents|signers|amendments|wars|battles|years|stars|people|founding fathers? ; signers|founding fathers? ; amendments ; original|first|#13 presidents|amendments ; lucky ; each? president|presidents|war|wars ; new|current|present|modern states|colonies ; british|spanish|french|mexican states|flag ; confederate states
+
+q122 loose ctx=stars,star,represent,represents,stand,flag,there,were,are,each,one,symbolize,every,we
+0: #1? star|stars? each|every|per state|states ; star per state
+1: each|every star? represent|represents|stand|stands|symbolize|symbolizes? state|states ; represent|represents|stand|stands|symbolize|symbolizes|number each|every|all? state|states
+2: #50 states|state ; there #50 states
+! #13 colonies|states original? ; original|#13|#50 colonies|colony ; #50 presidents|amendments|senators|years|governors|people|capitals|cities|countries|representatives ; presidents|president ; colonies ; amendments ; senators ; galaxy|sky|stars space|universe ; confederate|southern|northern|some|original|half states ; each|every president|colony|city|country|war|senator|governor
+
+q123 ctx=anthem,national,song
+0: star spangled banner ; star spangled|sprinkled|spangle|spangel banner|banner?
+! america beautiful ; god bless america ; my country tis thee? ; pledge allegiance ; yankee doodle ; e pluribus unum ; this land your|my land? ; stars stripes forever? ; battle hymn republic? ; star wars ; born usa ; flag ; amazing grace ; national anthem ; o|oh canada ; hail chief
+
+q124 loose ctx=means,mean,latin,motto
+0: out? many one|#1 ; from? many|lots|plenty one|#1 ; many one|#1 ; many becomes|become|makes|into|made one|#1
+1: we all? become|becomes|became|are|come|unite|united|together|form one|#1|united|together ; become|becoming one|#1
+! god we? trust ; in god we? trust ; liberty|freedom|justice all? ; one many ; out? one many ; land free ; united|divided we stand|fall ; everyone|men created? equal ; one nation|for under|all? god? ; one many ; we people ; one one all? ; always faithful ; none ; out #2 one ; life liberty ; for all
+
+q125 loose ctx=holiday,day,celebrate,celebrates,celebration,july 4
+0: celebrate|celebrates|celebrating|celebration|holiday|commemorate|honor|day|remember|when|mark|marks us?|american?|america?|country?|countrys?|our? independence|independent|freedom|free from?|britain?|england?|british? ; independence|independent|freedom|free|separated|separation from? britain|england|british ; us|america|american|americas|country|our|countrys independence|freedom|independent|free from?|britain? ; declaration independence signed|adopted ; signing declaration independence? ; declared independence|freedom britain? ; became|become|becoming|got|gained|won|get independence|independent|free|freedom
+1: country|countrys|americas|nation|nations|us|america|our birthday|birth|born ; birthday|birth country|nation|us|america
+! end|ended|celebrate|honor|when slavery|slaves|war|civil|veterans|soldiers|workers|labor|presidents|president|thanksgiving|christmas|columbus ; veterans|soldiers|military|workers ; memorial|labor|veterans|presidents|columbus day ; president|presidents|washingtons|washington|lincolns|lincoln|kings|king|mlk birthday|born ; celebrate|honor|holiday|day women ; mexico|mexican|france|french|texas independence|mexico? ; independence|free|freedom|freed|independent from? france|spain|mexico|germany|slavery|russia|japan ; constitution ; new year ; slaves freed|free ; british|england|britain independence|birthday|? from? us|america ; #4th|#4 june
+
+q126 ctx=holiday,holidays,national,us,the,day,days
+0: new year|years|yearss|years_day day? ; january_1
+1: martin luther? king|kings jr|junior? birthday? ; luther king ; mlk birthday? ; doctor|dr king|kings
+2: presidents|president|presidential day ; george? washington|washingtons birthday ; presidents
+3: memorial
+4: juneteenth ; june_19 ; emancipation day
+5: independence ; july_4
+6: labor|labour
+7: columbus|colombus ; indigenous people|peoples ; columbus indigenous?|people?|peoples?
+8: veterans|veteran|veterens
+9: thanksgiving|thanks_giving
+10: christmas|xmas
+! halloween ; easter ; valentine|valentines ; mother|mothers day ; father|fathers day ; saint|st? patrick|patricks|pattys ; good friday ; new year|years eve ; christmas eve ; flag day ; hanukkah|chanukah ; earth day ; cinco mayo ; black friday ; ramadan|eid ; diwali ; groundhog ; super bowl ; election day ; tax day ; kwanzaa ; passover ; memory day ; spring break ; april fools ; sunday|saturday|birthday ; boxing ; chinese|lunar new year? ; lincoln|lincolns birthday ; soldiers day ; president_trump day
+
+q127 loose ctx=holiday,day,honor,honors,remember,remembers,celebrate,military,who,people,war,wars,service,country,us,american,fallen,those,commemorate
+0: died|dead|fallen|killed|death|deaths|die|lost|gave|sacrificed|perished|passed soldiers|military|service|war|troops|servicemen|wars|army|battle|serving|combat|fighting|veterans|members|lives|life ; soldiers|troops|servicemen|veterans|service_members|heroes|military|army died|dead|killed|fallen|lost|death|deaths|gave|sacrificed|perished|passed service?|war?|lives?|life?|serving?|battle?|military?|combat? ; fallen soldiers|heroes|troops|military|veterans|servicemen
+! living|alive|live|retired|current|active|survived|returned|not soldiers|veterans|military|died|troops ; served|serve military|army|service ; veterans ; veterans|people who? served|serve|survived|fought ; independence ; workers|worker|labor ; presidents|president died?|dead? ; end|start war|summer ; died civilians|presidents|police|slaves ; police|teachers|slaves|workers|mothers|christ|jesus|kings|king|civilians|parents died|die|killed|dead? ; soldiers|military ; enemy|german|british|japanese soldiers died? ; birthday ; memory
+
+q128 loose ctx=holiday,day,honor,honors,remember,celebrate,thank,thanks,who,people,war,wars,country,us,american,those,members,november,11,appreciate,commemorate
+0: honor|honors|honoring|celebrate|celebrates|thank|thanks|remember|appreciate|commemorate people? military|soldiers|troops|army|servicemen|service_members|soldier people?|members?|personnel?|service? ; people|members|men|women|persons|those|everyone|anyone military|army|forces|armed|service|navy ; armed forces ; service members|men
+1: honor|honors|honoring|celebrate|celebrates|thank|thanks|remember|appreciate|commemorate veterans|vets ; honor|honors|thank|celebrate people?|those?|members? serve|serving|service military|army|war|forces|armed|country|navy|us|nation forces? ; honor|honors|honoring|celebrate|thank|remember|people|those|men|women|members|soldiers|holiday served|serve|serving|fought ; ^=served ; people|those|men|women|members =served|=fought military|army|war|forces|armed|country|navy|us|nation|wars? forces? ; retired|former|past|ex soldiers|military|troops
+! died|dead|fallen|killed|death|deaths|die|lost|perished|passed soldiers?|military?|service?|war?|troops?|only? ; soldiers|military|veterans|troops|people died|dead|killed|fallen|passed ; independence ; workers|worker|labor ; presidents|president ; end slavery ; not serve|served|military|veterans ; police|teachers|doctors|veterinarians|animals|nurses ; served|serve jury|food|president|church|restaurant ; birthday ; columbus ; vegetarians ; enemy|german|british|japanese soldiers|veterans|military ; end war|worldwar only?

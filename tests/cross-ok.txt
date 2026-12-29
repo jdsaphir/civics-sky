@@ -1,0 +1,46 @@
+# Answers printed under one question that are also right for another. Reviewed by hand.
+q004 | Social contract
+q006 | Protects the rights of the people
+q006 | It identifies individual freedoms.
+q008 | Natural rights
+q015 | To keep the president from becoming too powerful
+q018 | Senate and House
+q020 | Declare war
+q025 | Two
+q031 | Citizens from their state
+q032 | Citizens of their state
+q032 | People of their state
+q033 | Citizens from their district
+q034 | Citizens in their district
+q034 | People from their district
+q034 | People in their district
+q037 | So one part does not become too powerful
+q040 | Vice-President
+q041 | U.S. diplomat
+q042 | President
+q043 | President
+q044 | President
+q045 | President
+q046 | The President
+q058 | Declares war
+q063 | 15th Amendment
+q063 | 19th Amendment
+q070 | Obey the laws of the United States
+q073 | Liberty
+q073 | Freedom of religion
+q077 | Self-government
+q084 | Defend the Constitution
+q087 | Secretary of State
+q089 | Secretary of the Treasury
+q091 | The Civil War
+q092 | Civil War
+q093 | Freed the slaves
+q094 | Emancipation Proclamation
+q096 | Civil War
+q109 | To stop the spread of communism
+q112 | Fought for civil rights
+q112 | Worked for equality for all Americans
+q113 | Equality
+q113 | Fought to end racial discrimination
+q120 | New Jersey
+q125 | It says America is free from British control.

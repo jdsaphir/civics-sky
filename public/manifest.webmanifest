@@ -1,0 +1,3 @@
+{"id":"./","name":"Civics Sky","short_name":"Civics Sky","description":"Practice the 128 civics questions of the U.S. naturalization test, offline.","lang":"en-US","start_url":"./","scope":"./","display":"standalone","orientation":"any","background_color":"#0A1128","theme_color":"#0A1128","categories":["education","games"],
+"icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}],
+"shortcuts":[{"name":"Take a test","url":"./?play=test"},{"name":"Survival","url":"./?play=survival"},{"name":"Weak spots","url":"./?play=weak"}]}

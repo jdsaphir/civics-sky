@@ -1,0 +1,34 @@
+{
+  "name": "civics-sky",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "test": "vitest run",
+    "update-data": "tsx scripts/update.ts",
+    "verify-data": "tsx scripts/verify-pdf.ts",
+    "checker-report": "tsx scripts/checker-report.ts",
+    "test-live": "tsx scripts/test-live.ts",
+    "browser-check": "npm run build && tsx scripts/browser-check.ts"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans": "^6.0.1",
+    "@fontsource/sora": "^6.0.1",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^26.6.12",
+    "pdfjs-dist": "^6.5.438",
+    "playwright-core": "^1.66.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "wordlist-english": "^1.2.1"
+  }
+}

@@ -1,0 +1,15 @@
+# Well-known wrong candidates, compared against every answer. Unofficial; never shown as answers.
+[people]
+george? washington ; john? adams ; john_quincy adams ; samuel adams ; thomas? jefferson ; james? madison ; james? monroe ; andrew? jackson ; martin? van buren ; william_henry harrison ; john? tyler ; james? polk ; zachary taylor ; millard? fillmore ; franklin pierce ; james? buchanan ; abraham? lincoln ; andrew johnson ; ulysses? grant ; rutherford? hayes ; james? garfield ; chester arthur ; grover? cleveland ; benjamin harrison ; william? mckinley ; theodore|teddy roosevelt ; franklin? delano? roosevelt ; william? taft ; woodrow? wilson ; warren? harding ; calvin? coolidge ; herbert? hoover ; harry? truman ; dwight? eisenhower ; john? kennedy ; lyndon johnson ; richard? nixon ; gerald ford ; jimmy? carter ; ronald? reagan ; george? bush ; bill|hillary? clinton ; barack? obama ; donald? trump ; joe|joseph? biden ; kamala? harris ; mike pence ; benjamin|ben? franklin ; alexander? hamilton ; john? jay ; martin luther king ; christopher? columbus ; adolf? hitler ; nancy? pelosi ; kevin? mccarthy ; paul revere
+[states]
+alabama ; alaska ; arizona ; arkansas ; california ; colorado ; connecticut ; delaware ; florida ; georgia ; hawaii ; idaho ; illinois ; indiana ; iowa ; kansas ; kentucky ; louisiana ; maine ; maryland ; massachusetts ; michigan ; minnesota ; mississippi ; missouri ; montana ; nebraska ; nevada ; new hampshire ; new jersey ; new mexico ; new york ; north carolina ; north dakota ; ohio ; oklahoma ; oregon ; pennsylvania ; rhode island ; south carolina ; south dakota ; tennessee ; texas ; utah ; vermont ; virginia ; washington state? ; west virginia ; wisconsin ; wyoming ; puerto rico ; guam
+[countries]
+germany ; france ; italy ; russia ; soviet union ; china ; england ; britain ; mexico ; canada ; spain ; iraq ; iran ; kuwait ; afghanistan ; cuba ; north korea ; south korea ; korea ; vietnam ; japan ; ukraine ; israel ; india ; brazil ; africa ; europe
+[wars]
+civil war ; revolutionary war ; war #1812 ; worldwar #1 ; worldwar #2 ; korean war ; vietnam war ; cold war ; gulf war ; mexican american? war ; spanish american? war ; iraq war
+[branches]
+legislative ; executive ; judicial ; congress ; senate ; house representatives ; supreme court ; president ; vice president ; cabinet ; governor ; mayor ; speaker house ; chief justice ; senator ; representative
+[documents]
+declaration independence ; constitution ; bill rights ; federalist papers ; articles confederation ; emancipation proclamation ; mayflower compact ; magna carta ; gettysburg address
+[holidays]
+memorial day ; veterans day ; labor day ; independence day ; columbus day ; presidents day ; thanksgiving ; christmas ; easter ; halloween ; juneteenth

@@ -1,0 +1,384 @@
+# Hand-written answers for every question.  + must be accepted   - must never be accepted   ~ should ask to rephrase (never accepted)
+# Dynamic questions are tested in officials.test.ts
+q001
++ republic ; a republic ; it's a constitutional republic ; representative democrasy ; constitution based federal republic
+- monarchy ; democratic party ; republican ; not a republic ; dictatorship ; communism ; the president ; public
+~ democracy
+q002
++ the constitution ; constitution ; US constitution ; I think it's the Constitution ; constitushun ; the constitution is the supreme law of the land
+- the bill of rights ; the supreme court ; congress ; institution ; declaration of independence ; constitution or bill of rights ; the president
+q003
++ it forms the government ; protects our rights ; protects rights ; defines the powers of the government ; sets up the government ; protect the rights of people
+- it freed the slaves ; declares independence from Britain ; takes away rights ; does not protect rights ; forms the president of Texas in Mexico
+q004
++ self government ; self-goverment ; popular sovereignty ; people should govern themselves ; the consent of the governed ; social contract ; power comes from the people
+- the president has the power ; the king ; government controls the people ; popular ; not self government
+q005
++ amendments ; by amendment ; the amendment process ; amendmants ; they amend the constitution ; by adding amendments
+- the president decides ; executive order ; voting ; the supreme court ; 27 ; commandments
+q006
++ the rights of Americans ; basic rights of people living in the US ; our rights ; individual rights ; the rights of the people
+- the president ; the government ; rights of states ; bills ; not the rights of Americans
+q007
++ 27 ; twenty-seven ; twenty seven ; there are 27 amendments ; 27 amendments ; twenty-sevn
+- 17 ; 72 ; 2 ; 7 ; 270 ; 26 ; 28 ; 26 or 27 ; seventeen ; about 27 ; not 27 ; 27th street ; twenty ; 27.5 ; 127
+q008
++ it says America is free from British control ; all people are created equal ; all men are created equal ; free from england ; it identifies inherent rights ; it declared independence from Britain ; it lists individual freedoms
+- it freed the slaves ; it created the constitution ; America is not free from Britain ; free from France ; all men are not created equal
+q009
++ declaration of independence ; the declaration ; decleration of independance ; the Declaration of Independence said it
+- the constitution ; bill of rights ; articles of confederation ; independence day ; declaration of war ; constitution and declaration of independence
+q010
++ equality and liberty ; liberty, equality ; freedom and equality ; natural rights and social contract ; limited goverment, self government ; equality\nliberty
+- equality ; liberty ; equality and equality ; liberty and freedom ; slavery and liberty ; equality and money ; war and peace ; not equality and not liberty
+q011
++ declaration of independence ; the declaration ; declaration of independence.
+- constitution ; the bill of rights ; gettysburg address ; pledge of allegiance ; federalist papers
+q012
++ capitalism ; capitalist ; free market ; market economy ; capitolism ; a free market economy ; it is capitalism
+- communism ; socialism ; capital ; the stock market ; democracy ; not capitalism ; capitalism and socialism ; washington dc
+q013
++ everyone must follow the law ; no one is above the law ; nobody is above the law ; everybody has to obey the laws ; leaders must obey the law ; the goverment must follow the law ; the law applies to everyone
+- the president makes the law ; everyone is above the law ; people must obey the president ; not everyone must follow the law ; the president is above the law ; no one has to follow the law ; police make the rules
+~ the law ; law
+q014
++ federalist papers ; articles of confederation ; mayflower compact ; declaration of independence ; the iroquois great law of peace ; virginia declaration of rights ; anti-federalist papers
+- emancipation proclamation ; gettysburg address ; bill of rights ; the bible ; the star spangled banner ; mayflower ship
+q015
++ checks and balances ; separation of powers ; so one part doesn't become too powerful ; seperation of powers ; to balance the power ; so no branch has too much power ; checks and balanses
+- so one president has all the power ; to make laws ; because of tradition ; not checks and balances ; money
+q016
++ legislative, executive, judicial ; congress president courts ; judicial and executive and legislative ; legislative executive and judicial branches ; congress, the president, and the courts ; judishal, legislativ, exekutive ; congress, executive, judicial
+- legislative and executive ; executive ; executive, president, judicial ; congress, legislative, executive ; senate, house, president ; legislative, executive, military ; congress and the courts
+q017
++ executive ; the executive branch ; exectutive ; executive branch of government ; exekutive
+- legislative ; judicial ; congress ; execution ; not executive ; executive or legislative ; the military ; executor
+q018
++ congress ; the legislature ; legislative branch ; US congress ; the legislative ; congres ; national legislature ; congress writes the laws
+- the president ; executive ; judicial ; supreme court ; congress and the president ; state legislature ; progress ; the congressman
+q019
++ senate and house ; the house and the senate ; senate, house of representatives ; Senate and House of Representitives ; the house of representatives and the senate
+- senate ; the house ; senator and house ; senate and president ; senate and supreme court ; house and house of representatives ; white house and senate ; senate and white house
+q020
++ declares war ; write laws ; to make laws ; makes the federal budget ; pass laws ; declare war ; the budget ; writes lawz
+- veto bills ; sign bills ; enforce laws ; appoint judges ; declare peace ; interpret the laws ; not declare war ; elect the president
+q021
++ 100 ; one hundred ; a hundred ; hundred ; there are 100 senators ; one hundred senators ; 100 senators
+- 10 ; 1000 ; 50 ; 101 ; 110 ; 435 ; one thousand ; two hundred ; one hundred and one ; 1,00 ; 99 ; 1 00
+q022
++ 6 ; six ; six years ; 6 years ; it's six years ; a six year term
+- 16 ; 60 ; 2 ; 4 ; six months ; 5 ; 7 ; sixteen ; sixty ; 6 months ; sixth grade ; two or six ; six decades
+q024
++ 435 ; four hundred thirty-five ; four hundred and thirty five ; four thirty five ; 435 members ; four hundred thirty five voting members
+- 453 ; 345 ; 43 ; 45 ; 35 ; 4350 ; 100 ; 535 ; 434 ; 436 ; four hundred ; four hundred fifty three ; 435 or 100 ; four hundred thirteen five
+q025
++ 2 ; two ; two years ; 2 years ; it is a two year term
+- 12 ; 20 ; 22 ; 4 ; 6 ; two months ; twelve ; 3 ; 1 ; two terms and six years ; to
+q026
++ to more closely follow public opinion ; to follow public opinion ; to be closer to the people ; to represent the opinion of the public ; so they follow public opinyon
+- to save money ; to ignore public opinion ; because the president wants ; to not follow public opinion ; to have more power
+q027
++ 2 ; two ; two senators ; 2 per state ; every state has two ; each state has two senators
+- 1 ; 3 ; 12 ; 20 ; 100 ; 22 ; 50 ; one or two ; three ; two hundred ; ten
+q028
++ equal representation ; the great compromise ; connecticut compromise ; for equal representation of small states ; so the states are equal ; equal representasion
+- because of the population ; unequal representation ; missouri compromise ; three fifths compromise ; not equal representation ; because the president said so
+~ compromise state
+q031
++ the people of their state ; citizens of the state ; all the people of the state ; everyone in the state ; people of their state
+- the people of their district ; the president ; the country ; congress ; the senate ; people in another state ; not the people of the state
+q032
++ citizens of the state ; the people of the state ; citizens from their state ; voters in the state ; state citizens
+- the legislature ; the president ; the governor ; citizens from their district ; the house ; electoral college
+q033
+~ their district
++ people in their district ; citizens in their congressional district ; everyone in the district ; the citizens of the congresional district
+- people in their state ; the whole state ; the president ; the senate ; the country ; people from another district
+q034
++ citizens from their district ; people in the district ; voters in their congressional district ; citizens in their congressional distrikt
+- citizens from their state ; the president ; the state ; the electoral college ; the governor ; the senate
+q035
++ because they have more people ; the state's population ; population ; bigger population ; more people live there ; some states have more people ; based on populashun
+- because they have more land ; they have less people ; they are richer ; the same population ; not the population ; more senators
+q036
++ 4 ; four ; four years ; 4 years ; for four years
+- 14 ; 40 ; 8 ; 2 ; 6 ; four months ; forty ; fourteen ; 5 ; four or eight ; fourth ; for ; 44
+q037
++ the 22nd amendment ; because of the twenty-second amendment ; to keep the president from becoming too powerful ; so the president doesn't get too powerful ; 22nd amendment ; amendment 22
+- the 21st amendment ; 2nd amendment ; 12th amendment ; so the president has more power ; the 23rd amendment ; tradition ; 220th amendment ; not the 22nd amendment
+q040
++ the vice president ; vice president ; vise president ; the vice president of the United States ; the VP ; vice-president ; the vice president becomes president
+- the president ; the speaker of the house ; secretary of state ; not the vice president ; the vice ; the first lady ; vice principal ; vice president or speaker
+q041
++ veto bills ; signs bills into law ; vetoes bills ; commander in chief ; appoints judges ; enforces the laws ; appoints federal judges ; chief diplomat ; vetos bills ; comander in cheif
+- declares war ; makes laws ; writes laws ; interprets laws ; print money ; appoint senators ; does not sign bills ; changes the constitution ; commander
+q042
++ the president ; president ; presidant ; the president of the united states ; the president is the commander in chief
+- the vice president ; a general ; secretary of defense ; congress ; not the president ; the president and congress ; resident ; the president of mexico
+q043
++ the president ; president ; the president signs bills ; prezident
+- congress ; vice president ; supreme court ; the senate ; the speaker of the house ; president or congress ; precedent
+q044
++ the president ; president of the US ; the president vetoes bills
+- congress ; the vice president ; the supreme court ; the governor ; the senate and president ; anyone but the president
+q045
++ the president ; president ; the president appoints them
+- the senate ; congress ; the people ; chief justice ; vice president ; the governor
+q046
++ the cabinet ; the president ; federal agencies ; federal departments ; president of the united states ; departments and agencies ; cabinit
+- congress ; the supreme court ; the senate ; the courts ; cabinet and senate ; state agencies ; not the cabinet
+q047
++ advises the president ; advise the president ; gives advice to the president ; it helps the president make decisions ; advises the president of the united states ; advizes the president
+- makes laws ; protects the president ; elects the president ; advises congress ; replaces the president ; does not advise the president
+q048
+- agriculture and energy ; state and defense ; war and labor
++ secretary of state and defense ; secretary of energy and labor
++ secretary of state and secretary of defense ; attorney general, vice president ; secretary of labor, secretary of the interior ; secretary of war and secretary of state ; secretary of health and human services, secretary of housing and urban development ; secretary of the treasury\nattorney general ; atorney general and secratary of state ; director of the central intelligence agency and director of national intelligence
+- secretary of state ; attorney general ; secretary of state, secretary of state ; secretary of state and speaker of the house ; president and vice president ; secretary of war and secretary of defense ; governor and mayor ; surgeon general and postmaster general ; secretary ; secretary of sports and secretary of state
+q049
++ it decides who is president ; it elects the president ; decides who is elected president ; it chooses the president ; it is a compromise between the popular election and congress
+- it elects senators ; it teaches students ; it makes laws ; it does not decide who is president ; it elects the governor ; it elects judges
+q050
++ supreme court ; the federal courts ; federal court ; suprem cort ; the supreme court of the united states
+- congress ; the senate ; the president ; supreme leader ; the cabinet ; state courts ; not the supreme court ; tennis court
+q051
++ reviews laws ; explains laws ; interprets the laws ; decides if a law goes against the constitution ; resolves disputes ; settles disputes about the law ; explanes laws
+- makes laws ; writes laws ; enforces laws ; vetoes laws ; signs laws ; declares war ; breaks laws ; does not review laws
+q052
++ the supreme court ; supreme court ; suprem court ; the US supreme court ; the supreme court is the highest court
+- federal court ; district court ; state supreme court ; superior court ; congress ; appeals court ; not the supreme court ; the supreme law
+q053
++ 9 ; nine ; nine seats ; 9 justices ; there are nine justices
+- 19 ; 90 ; 8 ; 10 ; 6 ; ninety ; nineteen ; seven ; five ; 12 ; ninth ; 8 or 9
+q054
++ 5 ; five ; five justices ; 5 of them
+- 15 ; 50 ; 9 ; 4 ; 6 ; fifteen ; fifty ; 3 ; 5 or 6 ; fifth
+q055
++ for life ; life ; lifetime ; until retirement ; lifetime appointment ; until they retire ; until death ; for their whole life ; a lifetime apointment
+- 4 years ; 9 years ; life in prison 20 years ; not for life ; until the next election ; ten years ; wife ; half their life
+q056
++ to be independent ; to limit political influence ; to be independent of politics ; to limit outside influence ; so they are independent from politics ; to be independant
+- to have more influence ; to be dependent ; the president wants it ; to not be independent ; because they are old ; independence day
+q058
++ print money ; declare war ; mint coins ; make treaties ; create an army ; set foreign policy ; print paper money ; make treatys
+- provide education ; give a driver's license ; police ; fire department ; zoning ; collect taxes ; not declare war ; declare independence ; make coffee
+q059
+~ fire ; safety
++ give a driver's license ; provide education ; driver licenses ; police ; fire departments ; zoning and land use ; provide schooling ; drivers lisense
+- print money ; declare war ; make treaties ; mint coins ; create an army ; foreign policy ; immigration ; not education ; marriage
+q060
++ powers not given to the federal government belong to the states ; powers not given to the federal government belong to the states or the people ; the states keep the powers not given to the federal government ; it limits the powers of the federal government
+- the right to vote ; it ended slavery ; it gives the federal government more power ; freedom of speech ; powers belong to the federal government ; the president
+~ powers states
+q063
++ citizens 18 and older can vote ; you have to be 18 or older to vote ; you don't have to pay to vote ; women can vote ; any citizen can vote ; a male citizen of any race can vote ; women and men can vote ; eighteen and older ; no poll tax
+- citizens 21 and older can vote ; you must pay to vote ; citizens 16 and older ; only men can vote ; non citizens can vote ; 81 and older ; women can not vote ; under 18 can vote ; freedom of speech ; the 14th amendment
+q064
++ citizens ; US citizens ; citizens of the united states ; only citizens ; american citizens ; citizans
+- residents ; green card holders ; everyone ; non-citizens ; permanent residents ; citizens and residents ; cities ; not citizens ; immigrants
+q065
++ freedom of speech, freedom of religion, freedom of assembly ; speech, religion, assembly ; freedom of speech and religion and the right to bear arms ; freedom of expression, freedom of speech, petition the government ; speech religion bear arms ; freedom of speach, freedom of relijion, right to bear arms
+- freedom of speech, freedom of religion ; speech ; speech, freedom of speech, religion ; freedom of speech, religion, vote ; right to vote, right to work, right to drive ; freedom of speech freedom of speech freedom of speech ; speech, religion, free healthcare
+q066
++ the flag ; the united states ; the united states of america ; America ; the american flag ; our country ; the flagg
+- the president ; the constitution ; god ; the government ; the state flag ; congress ; not the flag ; the flag of mexico
+q067
++ defend the constitution and obey the laws ; give up loyalty to other countries, be loyal to the united states ; serve in the military and serve the nation ; obey the laws, defend the constitution ; be loyal to the US and defend the constitution of the US
+- defend the constitution ; obey the laws ; vote and pay taxes ; obey the laws, obey the laws ; defend the constitution and vote ; be loyal to other countries and obey the law ; break the laws and defend the constitution
+q068
++ naturalize ; be born in the united states ; naturalization ; derive citizenship ; born here ; through their parents ; naturalise ; being born in the US
+- marry a citizen ; buy citizenship ; get a green card ; pay money ; be born in Mexico ; work here ; visit the united states ; not be born in the united states ; natural
+q069
++ vote and run for office ; vote, join a political party ; join a civic group and join a community group ; contact elected officials, write to a newspaper ; help with a campaign and vote ; voting and running for office ; write to a newspaper, support or oppose an issue
+- vote ; vote and vote ; watch tv and vote ; read a newspaper and vote ; run for office ; voting, vote ; go shopping and go to school ; pay rent and vote
+q070
++ vote ; pay taxes ; obey the law ; serve in the military ; run for office ; join the army ; work for the government ; work for the local government ; servce in the military
+- break the law ; watch tv ; avoid taxes ; not vote ; travel ; run away ; make money ; not pay taxes ; boat
+q071
++ it's required by law ; required by law ; civic duty ; it is the law ; to fund the government ; the 16th amendment ; all people pay to fund the federal government ; required by the constitution ; sivic duty
+- to get rich ; it's optional ; the 15th amendment ; the 60th amendment ; not required by law ; to pay the president ; the 6th amendment ; to help Mexico
+q072
++ required by law ; civic duty ; makes the draft fair ; it's the law ; it is mandatory ; makes the draft fair if needed ; to make the draft fair
+- to get a job ; to vote ; not required ; to get money ; to avoid the draft ; it's voluntary ; to make the draft unfair
+q073
++ freedom ; religious freedom ; economic opportunity ; to escape persecution ; political liberty ; freedom of religion ; for freedom ; persecusion ; relijous freedom
+- gold ; slavery ; war ; to escape freedom ; not freedom ; vacation ; communism ; free food
+q074
++ native americans ; american indians ; indians ; the native americans ; native amercans ; indigenous people
+- europeans ; africans ; pilgrims ; the british ; african americans ; americans ; indians from india ; nobody ; not native americans ; native africans
+q075
++ africans ; people from africa ; african people ; africans were taken ; afrikans
+- native americans ; europeans ; south africans ; asians ; irish ; africans and asians ; not africans ; americans ; mexicans
+q076
++ american revolution ; the revolutionary war ; war of independence ; revolutionary war ; the american revolutionary war ; the revolution ; war for independance ; revolutionery war
+- civil war ; world war 1 ; war of 1812 ; the cold war ; french revolution ; world war ii ; the american civil war ; mexican revolution ; evolution ; revolutionary war and civil war
+~ war
+q077
+~ taxes
++ high taxes ; taxation without representation ; boston tea party ; stamp act ; taxes were too high ; they did not have self-government ; boston massacre ; british soldiers stayed in americans' houses ; quartering soldiers ; townshend acts ; intolerable acts ; taxation without representasion
+- low taxes ; slavery ; taxation with representation ; they had self government ; gold ; civil rights act ; tea ; women's rights ; not high taxes ; boston marathon
+q078
++ jefferson ; thomas jefferson ; Jeferson ; it was thomas jefferson ; tomas jeferson ; jefferson, thomas ; I think it's Thomas Jefferson ; Jefersen
+- washington ; adams ; benjamin franklin ; adams washington jefferson ; jefferson or adams ; not jefferson ; jefferson davis ; thomas ; jeff ; william jefferson clinton ; thomas edison ; jackson ; george jefferson
+q079
++ july 4, 1776 ; july 4 1776 ; 7/4/1776 ; july fourth seventeen seventy-six ; 4 july 1776 ; the fourth of july 1776 ; jul 4, 1776 ; July 4th, 1776 ; 1776-07-04 ; it was adopted on july 4, 1776 ; the 4th of july, seventeen seventy six ; jully 4, 1776
+- july 4, 1767 ; july 4, 1778 ; july 5, 1776 ; july 14, 1776 ; june 4, 1776 ; july 4, 1976 ; 1787 ; july 4, 176 ; july 4 17766 ; 4/7/1776 ; july 4 1676 ; july 2, 1776 ; not july 4, 1776 ; july 4, 1776 or july 4, 1787 ; july 4, 1787 ; january 4, 1776 ; july 40 1776
+~ july 4 ; 1776 ; july 4th ; july 1776
+q080
++ bunker hill ; battle of yorktown ; valley forge ; saratoga ; washington crossing the delaware ; declaration of independence ; battle of trenton ; the battle of bunker hill ; york town ; sarotoga ; washington crossed the delaware
+- gettysburg ; pearl harbor ; fort sumter ; valley ; washington ; battle of the bulge ; new york ; not yorktown ; yorktown and gettysburg ; the hill
+q081
++ new york, new jersey, virginia, georgia, delaware ; Virginia Maryland Georgia Delaware Connecticut ; new hampshire massachusetts rhode island connecticut new york ; pensylvania, conneticut, masachusetts, marylend, georga ; north carolina, south carolina, georgia, virginia, and maryland ; new york\nnew jersey\nvirginia\ngeorgia\nmaryland\ndelaware ; newyork, newjersey, virginia, georgia, delaware
+- new york, new jersey, virginia, georgia ; new york, new york, virginia, georgia, delaware ; new york, new jersey, west virginia, georgia, delaware ; new york, new jersey, texas, georgia, delaware ; new york ; florida, texas, california, ohio, maine ; carolina, carolina, new york, new jersey, georgia ; new mexico, new jersey, virginia, georgia, delaware ; york, jersey, virginia, georgia, delaware ; new york, new jersey, virginia, georgia, delaware, california ; new, new, new, new, new
+q082
++ the constitution ; constitution ; us constitution ; the united states constitution ; constitusion
+- declaration of independence ; bill of rights ; federalist papers ; articles of confederation ; texas constitution ; the constitution and the declaration of independence ; emancipation proclamation
+q083
++ madison ; james madison ; alexander hamilton ; hamilton ; john jay ; jay ; publius ; madisen ; alexander hamiltan ; madison and hamilton
+- thomas jefferson ; washington ; john adams ; james monroe ; john marshall ; hamilton and jefferson ; james ; not madison ; john hamilton ; benjamin franklin ; joy
+q084
++ they helped people understand the constitution ; they supported the constitution ; they explained the constitution ; to help people understand the constitusion ; they supported passing the constitution
+- they opposed the constitution ; they freed the slaves ; they were the constitution ; they declared independence ; they did not support the constitution ; money
+q085
++ inventor ; us diplomat ; first postmaster general ; founded the first free public libraries ; he was an inventor ; helped write the declaration of independence ; he started the first library ; diplomat ; inventer ; postmaster general of the united states
+- president ; first president ; general ; king ; he freed the slaves ; second president ; not an inventor ; first secretary of the treasury ; wrote the constitution ; investor ; invented the light bulb
+q086
+~ general ; founding father
++ first president ; father of our country ; the first president of the united states ; general of the continental army ; 1st president ; president of the constitutional convention ; he was the first president ; frist president
+- second president ; third president ; 11th president ; 10th president ; father of the constitution ; he wrote the declaration of independence ; freed the slaves ; not the first president ; general of the union army ; vice president ; 31st president
+q087
++ wrote the declaration of independence ; third president ; louisiana purchase ; first secretary of state ; founded the university of virginia ; 3rd president ; doubled the size of the united states ; he wrote the declaration of independance ; writer of the virginia statute on religious freedom
+- first president ; 13th president ; second president ; 30th president ; wrote the constitution ; father of the constitution ; freed the slaves ; first secretary of the treasury ; third vice president ; did not write the declaration of independence
+q088
++ father of the constitution ; fourth president ; 4th president ; president during the war of 1812 ; one of the writers of the federalist papers ; he wrote the federalist papers
+- father of our country ; third president ; 14th president ; 40th president ; president during the war of 1821 ; president during the civil war ; first president ; wrote the declaration of independence ; president during the war of 1912 ; the war of 1812
+q089
++ first secretary of the treasury ; wrote the federalist papers ; aide to george washington ; aide to general washington ; helped establish the first bank of the united states ; member of the continental congress ; first secretery of the tresury ; secretary of the treasury
+- president ; first president ; secretary of state ; second secretary of the treasury ; vice president ; wrote the declaration of independence ; aide to abraham lincoln ; not the secretary of the treasury ; second bank of the united states
+q090
++ louisiana ; the louisiana territory ; lousiana ; louisiana purchase ; luisiana territory
+- alaska ; florida ; texas ; ohio territory ; new orleans ; oregon territory ; louisiana and texas ; not louisiana ; territory
+q091
++ civil war ; war of 1812 ; the civil war ; mexican-american war ; spanish american war ; the war of eighteen twelve ; the american civil war ; mexican american war and civil war
+- world war 1 ; revolutionary war ; war of 1821 ; war of 1912 ; vietnam war ; war of 1218 ; cold war ; civil war and world war 2 ; civil rights ; war of 181 ; korean war ; war of 18122
+q092
++ civil war ; the civil war ; american civil war ; sivil war ; the civil war was between the north and south
+- revolutionary war ; world war 2 ; war of 1812 ; cold war ; the north and the south ; not the civil war ; civil rights ; uncivil war
+q093
++ gettysburg ; battle of gettysburg ; emancipation proclamation ; fort sumter ; sherman's march ; appomattox ; lincoln was assassinated ; vicksburg ; antietam ; sharpsburg ; gettisburg ; lee surrendered at appomattox ; apomattox ; fort sumpter
+- valley forge ; yorktown ; pearl harbor ; washington was assassinated ; bunker hill ; not gettysburg ; lincoln ; d-day ; gettysburg and yorktown ; boston tea party
+q094
++ freed the slaves ; 16th president ; emancipation proclamation ; gettysburg address ; saved the union ; he freed the slaves ; led the united states during the civil war ; sixteenth president ; preserved the union ; delivered the getysburg address
+- first president ; 15th president ; 60th president ; 6th president ; 61st president ; wrote the declaration of independence ; he did not free the slaves ; led the confederacy ; started slavery ; 17th president ; sixth president ; father of our country
+q095
++ freed the slaves ; it freed the slaves ; ended slavery ; freed slaves in the confederacy ; freed slaves in the southern states ; freed slaves in the confederate states ; freed the slaves in the south ; freeed the slaves
+- gave women the right to vote ; started slavery ; declared war ; freed the slaves in the north ; did not free the slaves ; ended the war ; declared independence ; made slaves
+q096
++ civil war ; the civil war ; american civil war ; the civil war ended slavery
+- revolutionary war ; world war 1 ; war of 1812 ; cold war ; not the civil war ; civil rights movement ; civil war or world war 2
+q097
++ 14th amendment ; the fourteenth amendment ; 14 ; fourteenth ; amendment 14 ; the 14th ; forteenth amendment
+- 4th amendment ; 41st amendment ; 13th amendment ; 15th amendment ; 40th amendment ; 1st amendment ; 14th and 15th amendment ; 114th amendment ; fortieth amendment ; fourth amendment ; not the 14th amendment
+q098
++ 1870 ; after the civil war ; during reconstruction ; 15th amendment ; with the fifteenth amendment ; eighteen seventy ; reconstruction
+- 1780 ; 1807 ; 1970 ; 1871 ; 1920 ; 19th amendment ; 5th amendment ; 50th amendment ; before the civil war ; 187 ; after the revolutionary war ; 1869 ; 18700 ; 51st amendment ; not after the civil war
+q099
++ susan b. anthony ; susan b anthony ; harriet tubman ; elizabeth cady stanton ; sojourner truth ; lucy stone ; lucretia mott ; susan anthony ; tubman ; harriet tubmen ; stanton ; susan b antony ; suzan b anthony ; elizabeth stanton
+- rosa parks ; susan ; elizabeth ; eleanor roosevelt ; martin luther king ; emma stone ; mark anthony ; elizabeth warren ; harriet beecher stowe ; not susan b anthony ; lucy ; queen elizabeth ; harriet
+q100
+- 1 ; 2 ; gulf of mexico
++ world war 1 ; world war two ; world war II ; ww2 ; WWI ; vietnam war ; korean war ; gulf war ; persian gulf war ; vietnam ; first world war ; world war one ; veitnam war ; second world war ; W.W. II ; world war 1 and world war 2
+- civil war ; world war 3 ; war of 1812 ; revolutionary war ; world war 11 ; world war 12 ; world war 22 ; iraq war ; korean war and civil war ; spanish american war ; mexican war ; world war iii ; ww3
+~ world war
+q101
++ because germany attacked us ships ; germany attacked american ships ; to support the allied powers ; to oppose the central powers ; to help england and france ; to fight germany ; germany atacked us ships ; to support england, france, italy and russia
+- pearl harbor ; japan attacked us ; to support germany ; to support the central powers ; to stop communism ; to oppose the allied powers ; we attacked germany ; slavery ; england attacked us ships ; germany did not attack us ships ; hitler
+q102
++ 1920 ; nineteen twenty ; after world war 1 ; 19th amendment ; with the nineteenth amendment ; after world war I ; in 1920 ; after the first world war
+- 1902 ; 1290 ; 1820 ; 1921 ; 1919 ; 192 ; 19 ; after world war 2 ; 9th amendment ; 15th amendment ; 91st amendment ; 2019 ; 1870 ; 19200 ; before world war 1 ; twenty nineteen ; 1920 or 1870 ; after world war 11
+q103
++ longest economic recession in modern history ; the longest recession ; longest economic recession ; the worst economic crisis ; a long economic depression ; longest economic recesion in history
+- a war ; mental illness ; the shortest recession ; economic growth ; a hurricane ; a sad time ; not a recession ; the longest war
+~ recession
+q104
++ 1929 ; the great crash ; stock market crash ; stock market crash of 1929 ; the great crash of 1929 ; nineteen twenty-nine ; when the stock market crashed ; october 1929
+- 1992 ; 1928 ; 1939 ; 1829 ; 192 ; 29 ; stock market crash of 1987 ; world war 2 ; car crash ; 1930 ; 1919 ; 1299 ; stock market crash of 1992 ; 19290 ; housing market crash
+q105
++ franklin roosevelt ; roosevelt ; FDR ; franklin d. roosevelt ; franklin delano roosevelt ; rosevelt ; f.d.r. ; president roosevelt ; roosvelt ; franklin rosevelt ; frank lin roosevelt
+- theodore roosevelt ; teddy roosevelt ; truman ; hoover ; eleanor roosevelt ; franklin ; benjamin franklin ; not roosevelt ; roosevelt or truman ; lincoln ; churchill ; franklin pierce
+q106
++ pearl harbor ; japanese attacked pearl harbor ; japan attacked pearl harbor ; bombing of pearl harbor ; to support the allied powers ; to oppose the axis powers ; to fight germany and japan ; perl harbor ; pearl harbour ; to oppose germany, italy and japan ; because Japan bombed Pearl Harbor
+- germany attacked pearl harbor ; to support the axis powers ; to stop communism ; pearl ; the lusitania ; to oppose the central powers ; pearl necklace ; we attacked japan ; not pearl harbor ; slavery ; to support germany
+q107
++ general during world war 2 ; 34th president ; president during the korean war ; general in world war II ; signed the federal-aid highway act ; created the interstate system ; thirty-fourth president ; he was the 34th president ; federal highway act of 1956 ; world war 2 general
+- 43rd president ; 33rd president ; general during world war 1 ; general in the civil war ; president during the vietnam war ; 4th president ; 30th president ; first president ; president during world war 2 ; 3rd president ; federal highway act of 1965 ; not a general
+~ general
+q108
++ soviet union ; the soviet union ; russia ; USSR ; the U.S.S.R. ; the soviets ; soviet unyon ; rusia ; soviet union and russia
+- china ; germany ; japan ; the union ; european union ; russia and china ; not russia ; cuba ; korea ; prussia ; north korea
+q109
++ communism ; nuclear war ; the spread of communism ; comunism ; nuclear weapons ; nuclear attack ; atomic war ; nucular war
+- capitalism ; terrorism ; slavery ; cold weather ; civil war ; not communism ; consumerism ; nuclear family ; communion ; democracy
+q110
++ to stop the spread of communism ; to stop communism ; stop comunism ; to fight communism ; to prevent the spread of communism ; to contain communism
+- to spread communism ; to stop terrorism ; to help north korea ; oil ; to support communism ; to stop the spread of democracy ; to not stop communism ; pearl harbor
+~ communism
+q111
++ to stop the spread of communism ; to stop communism ; to fight the communists ; stop the spred of communism
+- to spread communism ; to stop terrorism ; to help communism ; oil ; hitler ; to support north vietnam ; to stop the war
+q112
++ fought to end racial discrimination ; ended racial discrimination ; fought for equal rights ; fought against segregation ; tried to end discrimination ; fought racial discriminasion ; fought for civil rights
+- supported racial discrimination ; ended slavery ; fought for independence ; started a war ; fought against civil rights ; did not end discrimination ; ended the civil war
+q113
++ fought for civil rights ; civil rights leader ; worked for equality ; equality for all americans ; he fought for sivil rights ; I have a dream speech ; worked for equality for all Americans ; so people would not be judged by the color of their skin
+- he was president ; freed the slaves ; fought against civil rights ; he was a king ; supported segregation ; did not fight for civil rights ; an inventor ; people judged by the color of their skin
+q114
++ to force the iraqi military from kuwait ; to get iraq out of kuwait ; to remove iraq from kuwait ; iraq invaded kuwait ; to liberate kuwait ; to force the iraqi millitary from kuwait ; to free kuwait
+- oil ; to help iraq ; kuwait invaded iraq ; to stop communism ; to force the iranian military from kuwait ; 9/11 ; to remove kuwait from iraq ; terrorists ; to help iraq invade kuwait
+~ kuwait
+q115
++ terrorists attacked the united states ; terrorist attack ; the twin towers were attacked ; terrorists crashed planes into the world trade center ; planes crashed into the pentagon ; terrorists attacked america ; a plane crashed in a field in pennsylvania ; terorists attacked the united states
+- pearl harbor ; japan attacked the united states ; a hurricane ; the war started ; an election ; the united states attacked iraq ; terrorists did not attack ; russia attacked ; terrorists attacked japan
+q116
++ war in afghanistan ; war in iraq ; war on terror ; iraq war ; afganistan war ; global war on terror ; the war on terrorism ; iraq ; afghanistan and iraq
+- vietnam war ; gulf war ; world war 2 ; korean war ; war in iran ; iran ; civil war ; cold war ; iraq and vietnam ; pakistan ; war of 1812 ; not iraq ; war on drugs
+q117
++ cherokee ; navajo ; apache ; sioux ; cheroke ; the navajo tribe ; seminole ; mohawk ; lakota ; navaho ; pueblo ; choctaw ; hopi ; cherokee nation ; inupiat ; creek ; crow ; blackfeet ; cheyenne
+- aztec ; maya ; inca ; greek ; american indian ; zulu ; cherry ; not cherokee ; cherokee and aztec ; hope ; mexican ; indian ; crew ; mayan
+q118
++ light bulb ; airplane ; the airplane ; cars ; automobile ; assembly line ; landing on the moon ; skyscrapers ; integrated circuit ; lightbulb ; moon landing ; the light bulbs ; air plane ; skyscrappers ; plane
+- wheel ; paper ; landing on mars ; pizza ; not the airplane ; light ; bulb ; airport ; gunpowder ; moon ; airplane and paper
+q119
++ washington dc ; washington, d.c. ; washington ; washington d c ; it's washington dc ; washinton dc ; washington, district of columbia ; the capital is washington dc
+- new york ; washington state ; philadelphia ; washington or new york ; not washington ; austin ; george washington ; colombia ; maryland
+q120
++ new york ; new york harbor ; liberty island ; new york city ; new jersey ; hudson river ; new york harbour ; newyork ; liberty iland ; near new york city ; new york, new york ; on the hudson
+- washington dc ; paris ; ellis island ; boston ; new mexico ; new hampshire ; philadelphia ; not new york ; new york or boston ; long island ; york ; boston harbor ; new
+q121
+~ colonies ; states
++ because there were 13 original colonies ; 13 original colonies ; the stripes represent the original colonies ; for the thirteen colonies ; 13 colonies ; thirteen original colonys ; the original 13 colonies
+- 50 states ; 13 presidents ; 31 colonies ; 3 colonies ; 30 colonies ; 12 original colonies ; 13 signers ; not the 13 colonies ; the original presidents ; 130 colonies ; thirty colonies ; 14 colonies
+q122
+~ states ; stars
++ one star for each state ; there are 50 states ; each star represents a state ; 50 states ; because there are fifty states ; one for each state ; every star is a state
+- 13 colonies ; 50 presidents ; 15 states ; 5 states ; 51 states ; 13 states ; one for each president ; 500 states ; fifteen states ; not 50 states ; 48 states
+q123
++ the star spangled banner ; star-spangled banner ; star spangled baner ; the star spangeled banner ; star spangled ; the star-spangled banner is the national anthem
+- god bless america ; america the beautiful ; stars and stripes ; pledge of allegiance ; star wars ; the national anthem ; not the star spangled banner ; the flag ; banner
+q124
++ out of many, one ; out of many one ; we all become one ; from many one ; out of meny, one ; we become one
+- in god we trust ; liberty and justice for all ; out of one, many ; one nation under god ; out of many, two ; not one ; united we stand ; out of many
+q125
++ a holiday to celebrate US independence ; the country's birthday ; america's birthday ; celebrates independence from britain ; to celebrate our independance ; the birthday of the united states ; independence from england
+- end of slavery ; labor day ; honors soldiers ; the president's birthday ; independence from france ; mexico's independence ; a holiday to honor veterans ; washington's birthday ; independence from spain ; not independence
+q126
+- king, washington, george ; christmas, day, labor day
++ christmas, thanksgiving, labor day ; new year's day, memorial day, veterans day ; independence day, juneteenth, columbus day ; martin luther king day, presidents day, christmas ; thanksgiving christmas new years ; MLK day, washington's birthday, veterans day ; crismas, thanksgivin, laber day ; july 4th, christmas, labor day ; new year's, christmas, independence day
+- christmas, thanksgiving ; christmas, christmas day, thanksgiving ; christmas, halloween, thanksgiving ; christmas ; easter, halloween, valentine's day ; independence day, fourth of july, christmas ; new year's eve, christmas, labor day ; mother's day, father's day, christmas ; presidents day, washington's birthday, christmas ; christmas eve, thanksgiving, labor day
+q127
++ a holiday to honor soldiers who died ; to honor soldiers who died in military service ; to remember soldiers who died in war ; honors fallen soldiers ; honors those who died in the military ; to honor solders who died in military service ; a day to remember people who died in military service
+- honors veterans ; honors workers ; honors living soldiers ; the end of the war ; honors the president ; to honor people who served in the military ; honors civilians who died ; to honor soldiers who did not die ; christmas
+~ honors soldiers
+q128
++ a holiday to honor people in the military ; to honor people who served in the military ; honors veterans ; to honor people who have served ; honors those who served ; to thank the soldiers ; to honor people in the militery
+- honors soldiers who died ; honors presidents ; honors workers ; to honor people who died in the military ; honors doctors ; the end of slavery ; to honor people who did not serve ; honors columbus
